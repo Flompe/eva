@@ -1,0 +1,115 @@
+{
+  "manifest_version": "lingua-001-manifest/1",
+  "package": "LINGUA-001",
+  "corpus_version": "C0-synthetic-v1",
+  "generator_version": "lingua-001-gen/1",
+  "lexicon_version": "lingua-001-lex/1",
+  "seed": "LINGUA-001/C0/seed-1",
+  "provenance": "C0 – helt syntetiskt, genererat av src/generate.mjs. Ingen privat data, inga EVA-poster, inga externa källor.",
+  "note": "facts.jsonl är facit och läses aldrig av armarna; den används bara för att skapa frågor och etiketter.",
+  "files": {
+    "corpus.jsonl": {
+      "sha256": "f9af5a0e6bcef032fb786e025c67dc49755f8bd0d87ef9f896cc32d1a212d21f",
+      "bytes": 37747,
+      "records": 322
+    },
+    "facts.jsonl": {
+      "sha256": "c9d9cc87b2aaa05bf75b5484beb2449d2c7cda900ec3ef4da646644800b8ff36",
+      "bytes": 37533,
+      "records": 322
+    },
+    "queries/train.jsonl": {
+      "sha256": "a92402e42017fbddee791ad1d91a8c57fec14e99c2840e4edd05f68b22250d0b",
+      "bytes": 138890,
+      "records": 792
+    },
+    "queries/validation.jsonl": {
+      "sha256": "e434981d45c8e5b71f3993cb96f028037014b319e1fd057e7aca86f481f8e35a",
+      "bytes": 32856,
+      "records": 176
+    },
+    "queries/test.jsonl": {
+      "sha256": "a2ebd7e52947030b9131fc9764eb7c681a341b0379cbd3fa32d0812101addde4",
+      "bytes": 30516,
+      "records": 176
+    },
+    "queries/fixtures.jsonl": {
+      "sha256": "4635877abb3a99f392e64254c3b6a3437e199741abaf9767c87710a93d559896",
+      "bytes": 1399,
+      "records": 7
+    }
+  },
+  "splits": {
+    "train": [
+      "f00",
+      "f02",
+      "f03",
+      "f05",
+      "f06",
+      "f07",
+      "f08",
+      "f11",
+      "f13",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f22",
+      "f23",
+      "f24",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f29",
+      "f30",
+      "f31",
+      "f32",
+      "f33",
+      "f35",
+      "f39"
+    ],
+    "test": [
+      "f01",
+      "f04",
+      "f12",
+      "f20",
+      "f21",
+      "f36"
+    ],
+    "validation": [
+      "f09",
+      "f10",
+      "f14",
+      "f34",
+      "f37",
+      "f38"
+    ],
+    "fixtures": [
+      "fx"
+    ]
+  },
+  "split_hash": "0d64e27855c7aafea03c313805c7d4e354e4fbda5bb034663abdfee58839b47b",
+  "dataset_hash": "cd6bdd35dc6c026c076356207eadaeff7f5b89a1a9cd813b0841a5c84ca8aa67",
+  "counts": {
+    "corpus_sentences": 322,
+    "families": 41,
+    "queries_by_split": {
+      "train": 792,
+      "validation": 176,
+      "test": 176,
+      "fixtures": 7
+    },
+    "queries_by_category": {
+      "exact_neg": 94,
+      "polarity_flip": 320,
+      "role_swap": 320,
+      "exact_pos": 226,
+      "unseen_combination": 160,
+      "unknown_word": 24,
+      "critical": 7
+    },
+    "negative_facts": 95
+  }
+}

@@ -1,0 +1,792 @@
+{"qid":"train-0000","split":"train","category":"exact_neg","text":"Hugo besöker inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s0"]}
+{"qid":"train-0001","split":"train","category":"polarity_flip","text":"Hugo besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0002","split":"train","category":"role_swap","text":"Bror besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0003","split":"train","category":"exact_neg","text":"Ines ser inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s1"]}
+{"qid":"train-0004","split":"train","category":"polarity_flip","text":"Ines ser Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0005","split":"train","category":"role_swap","text":"Greta ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0006","split":"train","category":"exact_pos","text":"Greta ser Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s2"]}
+{"qid":"train-0007","split":"train","category":"polarity_flip","text":"Greta ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0008","split":"train","category":"role_swap","text":"Ines ser Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0009","split":"train","category":"exact_pos","text":"Elin kritiserar Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s3"]}
+{"qid":"train-0010","split":"train","category":"polarity_flip","text":"Elin kritiserar inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0011","split":"train","category":"role_swap","text":"Frej kritiserar Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0012","split":"train","category":"exact_pos","text":"Lova ringer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s4"]}
+{"qid":"train-0013","split":"train","category":"polarity_flip","text":"Lova ringer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0014","split":"train","category":"role_swap","text":"Alva ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0015","split":"train","category":"exact_pos","text":"Greta ser Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s5"]}
+{"qid":"train-0016","split":"train","category":"polarity_flip","text":"Greta ser inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0017","split":"train","category":"role_swap","text":"Bror ser Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0018","split":"train","category":"exact_pos","text":"Bror kritiserar Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s6"]}
+{"qid":"train-0019","split":"train","category":"polarity_flip","text":"Bror kritiserar inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0020","split":"train","category":"role_swap","text":"Kaj kritiserar Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s7"]}
+{"qid":"train-0021","split":"train","category":"exact_pos","text":"Kaj kritiserar Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s7"]}
+{"qid":"train-0022","split":"train","category":"polarity_flip","text":"Kaj kritiserar inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
+{"qid":"train-0023","split":"train","category":"role_swap","text":"Bror kritiserar Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f00","relevant_ids":["f00-s6"]}
+{"qid":"train-0024","split":"train","category":"exact_pos","text":"Hugo följer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s0"]}
+{"qid":"train-0025","split":"train","category":"polarity_flip","text":"Hugo följer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0026","split":"train","category":"role_swap","text":"Elin följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0027","split":"train","category":"exact_pos","text":"Elin besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s1"]}
+{"qid":"train-0028","split":"train","category":"polarity_flip","text":"Elin besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0029","split":"train","category":"role_swap","text":"Bror besöker Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f03-s5"]}
+{"qid":"train-0030","split":"train","category":"exact_pos","text":"Frej ser Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s2"]}
+{"qid":"train-0031","split":"train","category":"polarity_flip","text":"Frej ser inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0032","split":"train","category":"role_swap","text":"Alva ser Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0033","split":"train","category":"exact_neg","text":"Alva ser inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s3"]}
+{"qid":"train-0034","split":"train","category":"polarity_flip","text":"Alva ser Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0035","split":"train","category":"role_swap","text":"Frej ser inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0036","split":"train","category":"exact_neg","text":"Hugo hjälper inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s4"]}
+{"qid":"train-0037","split":"train","category":"polarity_flip","text":"Hugo hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0038","split":"train","category":"role_swap","text":"Bror hjälper inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0039","split":"train","category":"exact_pos","text":"Bror hjälper Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s5"]}
+{"qid":"train-0040","split":"train","category":"polarity_flip","text":"Bror hjälper inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0041","split":"train","category":"role_swap","text":"Hugo hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0042","split":"train","category":"exact_pos","text":"Ines kritiserar Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s6"]}
+{"qid":"train-0043","split":"train","category":"polarity_flip","text":"Ines kritiserar inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0044","split":"train","category":"role_swap","text":"Jon kritiserar Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0045","split":"train","category":"exact_pos","text":"Elin följer Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f02","relevant_ids":["f02-s7"]}
+{"qid":"train-0046","split":"train","category":"polarity_flip","text":"Elin följer inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0047","split":"train","category":"role_swap","text":"Cora följer Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f02","relevant_ids":[]}
+{"qid":"train-0048","split":"train","category":"exact_pos","text":"Bror hjälper Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s0"]}
+{"qid":"train-0049","split":"train","category":"polarity_flip","text":"Bror hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0050","split":"train","category":"role_swap","text":"Lova hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0051","split":"train","category":"exact_pos","text":"Dag ringer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s1"]}
+{"qid":"train-0052","split":"train","category":"polarity_flip","text":"Dag ringer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0053","split":"train","category":"role_swap","text":"Lova ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0054","split":"train","category":"exact_neg","text":"Elin hjälper inte Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s2"]}
+{"qid":"train-0055","split":"train","category":"polarity_flip","text":"Elin hjälper Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0056","split":"train","category":"role_swap","text":"Cora hjälper inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0057","split":"train","category":"exact_neg","text":"Kaj följer inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s3"]}
+{"qid":"train-0058","split":"train","category":"polarity_flip","text":"Kaj följer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0059","split":"train","category":"role_swap","text":"Alva följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0060","split":"train","category":"exact_pos","text":"Alva följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s4"]}
+{"qid":"train-0061","split":"train","category":"polarity_flip","text":"Alva följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0062","split":"train","category":"role_swap","text":"Kaj följer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0063","split":"train","category":"exact_pos","text":"Bror besöker Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s5"]}
+{"qid":"train-0064","split":"train","category":"polarity_flip","text":"Bror besöker inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0065","split":"train","category":"role_swap","text":"Elin besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f02-s1"]}
+{"qid":"train-0066","split":"train","category":"exact_pos","text":"Cora följer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s6"]}
+{"qid":"train-0067","split":"train","category":"polarity_flip","text":"Cora följer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0068","split":"train","category":"role_swap","text":"Alva följer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0069","split":"train","category":"exact_pos","text":"Hugo ringer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f03-s7"]}
+{"qid":"train-0070","split":"train","category":"polarity_flip","text":"Hugo ringer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f03","relevant_ids":[]}
+{"qid":"train-0071","split":"train","category":"role_swap","text":"Kaj ringer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f03","relevant_ids":["f39-s1"]}
+{"qid":"train-0072","split":"train","category":"exact_pos","text":"Bror ser Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s0"]}
+{"qid":"train-0073","split":"train","category":"polarity_flip","text":"Bror ser inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0074","split":"train","category":"role_swap","text":"Hugo ser Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f27-s0"]}
+{"qid":"train-0075","split":"train","category":"exact_pos","text":"Bror besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s1"]}
+{"qid":"train-0076","split":"train","category":"polarity_flip","text":"Bror besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0077","split":"train","category":"role_swap","text":"Ines besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0078","split":"train","category":"exact_pos","text":"Jon hjälper Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s2"]}
+{"qid":"train-0079","split":"train","category":"polarity_flip","text":"Jon hjälper inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0080","split":"train","category":"role_swap","text":"Alva hjälper Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f13-s4"]}
+{"qid":"train-0081","split":"train","category":"exact_neg","text":"Frej hjälper inte Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s3"]}
+{"qid":"train-0082","split":"train","category":"polarity_flip","text":"Frej hjälper Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0083","split":"train","category":"role_swap","text":"Kaj hjälper inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0084","split":"train","category":"exact_neg","text":"Lova ringer inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s4"]}
+{"qid":"train-0085","split":"train","category":"polarity_flip","text":"Lova ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0086","split":"train","category":"role_swap","text":"Dag ringer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0087","split":"train","category":"exact_neg","text":"Ines följer inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s5"]}
+{"qid":"train-0088","split":"train","category":"polarity_flip","text":"Ines följer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0089","split":"train","category":"role_swap","text":"Alva följer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0090","split":"train","category":"exact_pos","text":"Lova besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s6"]}
+{"qid":"train-0091","split":"train","category":"polarity_flip","text":"Lova besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0092","split":"train","category":"role_swap","text":"Ines besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0093","split":"train","category":"exact_neg","text":"Ines besöker inte Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f05","relevant_ids":["f05-s7"]}
+{"qid":"train-0094","split":"train","category":"polarity_flip","text":"Ines besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0095","split":"train","category":"role_swap","text":"Lova besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f05","relevant_ids":[]}
+{"qid":"train-0096","split":"train","category":"exact_pos","text":"Cora ringer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s0"]}
+{"qid":"train-0097","split":"train","category":"polarity_flip","text":"Cora ringer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0098","split":"train","category":"role_swap","text":"Frej ringer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0099","split":"train","category":"exact_pos","text":"Jon besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s1"]}
+{"qid":"train-0100","split":"train","category":"polarity_flip","text":"Jon besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0101","split":"train","category":"role_swap","text":"Ines besöker Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0102","split":"train","category":"exact_pos","text":"Lova besöker Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s2"]}
+{"qid":"train-0103","split":"train","category":"polarity_flip","text":"Lova besöker inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0104","split":"train","category":"role_swap","text":"Kaj besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0105","split":"train","category":"exact_pos","text":"Greta följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s3"]}
+{"qid":"train-0106","split":"train","category":"polarity_flip","text":"Greta följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0107","split":"train","category":"role_swap","text":"Kaj följer Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s4"]}
+{"qid":"train-0108","split":"train","category":"exact_pos","text":"Kaj följer Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s4"]}
+{"qid":"train-0109","split":"train","category":"polarity_flip","text":"Kaj följer inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0110","split":"train","category":"role_swap","text":"Greta följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s3"]}
+{"qid":"train-0111","split":"train","category":"exact_neg","text":"Elin ringer inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s5"]}
+{"qid":"train-0112","split":"train","category":"polarity_flip","text":"Elin ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0113","split":"train","category":"role_swap","text":"Dag ringer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0114","split":"train","category":"exact_neg","text":"Hugo besöker inte Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s6"]}
+{"qid":"train-0115","split":"train","category":"polarity_flip","text":"Hugo besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0116","split":"train","category":"role_swap","text":"Lova besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0117","split":"train","category":"exact_pos","text":"Elin hjälper Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f06","relevant_ids":["f06-s7"]}
+{"qid":"train-0118","split":"train","category":"polarity_flip","text":"Elin hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0119","split":"train","category":"role_swap","text":"Jon hjälper Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f06","relevant_ids":[]}
+{"qid":"train-0120","split":"train","category":"exact_pos","text":"Lova följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s0"]}
+{"qid":"train-0121","split":"train","category":"polarity_flip","text":"Lova följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0122","split":"train","category":"role_swap","text":"Kaj följer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0123","split":"train","category":"exact_pos","text":"Ines besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s1"]}
+{"qid":"train-0124","split":"train","category":"polarity_flip","text":"Ines besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0125","split":"train","category":"role_swap","text":"Frej besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s2"]}
+{"qid":"train-0126","split":"train","category":"exact_pos","text":"Frej besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s2"]}
+{"qid":"train-0127","split":"train","category":"polarity_flip","text":"Frej besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0128","split":"train","category":"role_swap","text":"Ines besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s1"]}
+{"qid":"train-0129","split":"train","category":"exact_pos","text":"Elin ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s3"]}
+{"qid":"train-0130","split":"train","category":"polarity_flip","text":"Elin ser inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0131","split":"train","category":"role_swap","text":"Kaj ser Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s4"]}
+{"qid":"train-0132","split":"train","category":"exact_pos","text":"Kaj ser Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s4"]}
+{"qid":"train-0133","split":"train","category":"polarity_flip","text":"Kaj ser inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0134","split":"train","category":"role_swap","text":"Elin ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s3"]}
+{"qid":"train-0135","split":"train","category":"exact_pos","text":"Jon hjälper Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s5"]}
+{"qid":"train-0136","split":"train","category":"polarity_flip","text":"Jon hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0137","split":"train","category":"role_swap","text":"Lova hjälper Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0138","split":"train","category":"exact_pos","text":"Elin ringer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s6"]}
+{"qid":"train-0139","split":"train","category":"polarity_flip","text":"Elin ringer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0140","split":"train","category":"role_swap","text":"Lova ringer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f33-s2"]}
+{"qid":"train-0141","split":"train","category":"exact_pos","text":"Hugo ser Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f07","relevant_ids":["f07-s7"]}
+{"qid":"train-0142","split":"train","category":"polarity_flip","text":"Hugo ser inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0143","split":"train","category":"role_swap","text":"Cora ser Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f07","relevant_ids":[]}
+{"qid":"train-0144","split":"train","category":"exact_pos","text":"Jon ser Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s0"]}
+{"qid":"train-0145","split":"train","category":"polarity_flip","text":"Jon ser inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0146","split":"train","category":"role_swap","text":"Greta ser Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s1"]}
+{"qid":"train-0147","split":"train","category":"exact_pos","text":"Greta ser Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s1"]}
+{"qid":"train-0148","split":"train","category":"polarity_flip","text":"Greta ser inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0149","split":"train","category":"role_swap","text":"Jon ser Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s0"]}
+{"qid":"train-0150","split":"train","category":"exact_pos","text":"Bror följer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s2"]}
+{"qid":"train-0151","split":"train","category":"polarity_flip","text":"Bror följer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0152","split":"train","category":"role_swap","text":"Ines följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f35-s4"]}
+{"qid":"train-0153","split":"train","category":"exact_pos","text":"Hugo hjälper Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s3"]}
+{"qid":"train-0154","split":"train","category":"polarity_flip","text":"Hugo hjälper inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0155","split":"train","category":"role_swap","text":"Alva hjälper Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0156","split":"train","category":"exact_pos","text":"Frej ringer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s4"]}
+{"qid":"train-0157","split":"train","category":"polarity_flip","text":"Frej ringer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0158","split":"train","category":"role_swap","text":"Jon ringer Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0159","split":"train","category":"exact_pos","text":"Dag ser Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s5"]}
+{"qid":"train-0160","split":"train","category":"polarity_flip","text":"Dag ser inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0161","split":"train","category":"role_swap","text":"Jon ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0162","split":"train","category":"exact_neg","text":"Kaj hjälper inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s6"]}
+{"qid":"train-0163","split":"train","category":"polarity_flip","text":"Kaj hjälper Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0164","split":"train","category":"role_swap","text":"Dag hjälper inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0165","split":"train","category":"exact_neg","text":"Cora besöker inte Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f08","relevant_ids":["f08-s7"]}
+{"qid":"train-0166","split":"train","category":"polarity_flip","text":"Cora besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0167","split":"train","category":"role_swap","text":"Ines besöker inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f08","relevant_ids":[]}
+{"qid":"train-0168","split":"train","category":"exact_pos","text":"Bror besöker Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s0"]}
+{"qid":"train-0169","split":"train","category":"polarity_flip","text":"Bror besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0170","split":"train","category":"role_swap","text":"Hugo besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0171","split":"train","category":"exact_neg","text":"Greta kritiserar inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s1"]}
+{"qid":"train-0172","split":"train","category":"polarity_flip","text":"Greta kritiserar Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0173","split":"train","category":"role_swap","text":"Dag kritiserar inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0174","split":"train","category":"exact_neg","text":"Kaj besöker inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s2"]}
+{"qid":"train-0175","split":"train","category":"polarity_flip","text":"Kaj besöker Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0176","split":"train","category":"role_swap","text":"Alva besöker inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0177","split":"train","category":"exact_pos","text":"Dag ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s3"]}
+{"qid":"train-0178","split":"train","category":"polarity_flip","text":"Dag ser inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0179","split":"train","category":"role_swap","text":"Kaj ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0180","split":"train","category":"exact_pos","text":"Lova följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s4"]}
+{"qid":"train-0181","split":"train","category":"polarity_flip","text":"Lova följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0182","split":"train","category":"role_swap","text":"Bror följer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0183","split":"train","category":"exact_pos","text":"Alva följer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s5"]}
+{"qid":"train-0184","split":"train","category":"polarity_flip","text":"Alva följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0185","split":"train","category":"role_swap","text":"Jon följer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0186","split":"train","category":"exact_pos","text":"Jon ser Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s6"]}
+{"qid":"train-0187","split":"train","category":"polarity_flip","text":"Jon ser inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0188","split":"train","category":"role_swap","text":"Lova ser Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0189","split":"train","category":"exact_pos","text":"Jon ringer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f11","relevant_ids":["f11-s7"]}
+{"qid":"train-0190","split":"train","category":"polarity_flip","text":"Jon ringer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0191","split":"train","category":"role_swap","text":"Hugo ringer Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0192","split":"train","category":"exact_pos","text":"Greta hjälper Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s0"]}
+{"qid":"train-0193","split":"train","category":"polarity_flip","text":"Greta hjälper inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0194","split":"train","category":"role_swap","text":"Dag hjälper Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0195","split":"train","category":"exact_pos","text":"Bror följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s1"]}
+{"qid":"train-0196","split":"train","category":"polarity_flip","text":"Bror följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0197","split":"train","category":"role_swap","text":"Kaj följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f20-s4"]}
+{"qid":"train-0198","split":"train","category":"exact_neg","text":"Jon kritiserar inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s2"]}
+{"qid":"train-0199","split":"train","category":"polarity_flip","text":"Jon kritiserar Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0200","split":"train","category":"role_swap","text":"Hugo kritiserar inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0201","split":"train","category":"exact_pos","text":"Greta besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s3"]}
+{"qid":"train-0202","split":"train","category":"polarity_flip","text":"Greta besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0203","split":"train","category":"role_swap","text":"Frej besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0204","split":"train","category":"exact_pos","text":"Alva hjälper Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s4"]}
+{"qid":"train-0205","split":"train","category":"polarity_flip","text":"Alva hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0206","split":"train","category":"role_swap","text":"Jon hjälper Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f05-s2"]}
+{"qid":"train-0207","split":"train","category":"exact_neg","text":"Jon ringer inte Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s5"]}
+{"qid":"train-0208","split":"train","category":"polarity_flip","text":"Jon ringer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0209","split":"train","category":"role_swap","text":"Cora ringer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0210","split":"train","category":"exact_pos","text":"Alva hjälper Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s6"]}
+{"qid":"train-0211","split":"train","category":"polarity_flip","text":"Alva hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0212","split":"train","category":"role_swap","text":"Lova hjälper Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0213","split":"train","category":"exact_neg","text":"Alva kritiserar inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f13","relevant_ids":["f13-s7"]}
+{"qid":"train-0214","split":"train","category":"polarity_flip","text":"Alva kritiserar Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0215","split":"train","category":"role_swap","text":"Elin kritiserar inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f13","relevant_ids":[]}
+{"qid":"train-0216","split":"train","category":"exact_pos","text":"Greta ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s0"]}
+{"qid":"train-0217","split":"train","category":"polarity_flip","text":"Greta ser inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0218","split":"train","category":"role_swap","text":"Kaj ser Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f23-s2"]}
+{"qid":"train-0219","split":"train","category":"exact_pos","text":"Jon följer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s1"]}
+{"qid":"train-0220","split":"train","category":"polarity_flip","text":"Jon följer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0221","split":"train","category":"role_swap","text":"Lova följer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s2"]}
+{"qid":"train-0222","split":"train","category":"exact_pos","text":"Lova följer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s2"]}
+{"qid":"train-0223","split":"train","category":"polarity_flip","text":"Lova följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0224","split":"train","category":"role_swap","text":"Jon följer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s1"]}
+{"qid":"train-0225","split":"train","category":"exact_neg","text":"Alva hjälper inte Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s3"]}
+{"qid":"train-0226","split":"train","category":"polarity_flip","text":"Alva hjälper Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0227","split":"train","category":"role_swap","text":"Cora hjälper inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0228","split":"train","category":"exact_pos","text":"Lova besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s4"]}
+{"qid":"train-0229","split":"train","category":"polarity_flip","text":"Lova besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0230","split":"train","category":"role_swap","text":"Frej besöker Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f25-s3"]}
+{"qid":"train-0231","split":"train","category":"exact_neg","text":"Dag ser inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s5"]}
+{"qid":"train-0232","split":"train","category":"polarity_flip","text":"Dag ser Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0233","split":"train","category":"role_swap","text":"Frej ser inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0234","split":"train","category":"exact_pos","text":"Alva ringer Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s6"]}
+{"qid":"train-0235","split":"train","category":"polarity_flip","text":"Alva ringer inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0236","split":"train","category":"role_swap","text":"Cora ringer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s7"]}
+{"qid":"train-0237","split":"train","category":"exact_pos","text":"Cora ringer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s7"]}
+{"qid":"train-0238","split":"train","category":"polarity_flip","text":"Cora ringer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f15","relevant_ids":[]}
+{"qid":"train-0239","split":"train","category":"role_swap","text":"Alva ringer Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f15","relevant_ids":["f15-s6"]}
+{"qid":"train-0240","split":"train","category":"exact_pos","text":"Hugo kritiserar Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s0"]}
+{"qid":"train-0241","split":"train","category":"polarity_flip","text":"Hugo kritiserar inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0242","split":"train","category":"role_swap","text":"Cora kritiserar Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0243","split":"train","category":"exact_pos","text":"Cora ringer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s1"]}
+{"qid":"train-0244","split":"train","category":"polarity_flip","text":"Cora ringer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0245","split":"train","category":"role_swap","text":"Hugo ringer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0246","split":"train","category":"exact_pos","text":"Dag ringer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s2"]}
+{"qid":"train-0247","split":"train","category":"polarity_flip","text":"Dag ringer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0248","split":"train","category":"role_swap","text":"Elin ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0249","split":"train","category":"exact_pos","text":"Elin besöker Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s3"]}
+{"qid":"train-0250","split":"train","category":"polarity_flip","text":"Elin besöker inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0251","split":"train","category":"role_swap","text":"Kaj besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0252","split":"train","category":"exact_neg","text":"Kaj besöker inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s4"]}
+{"qid":"train-0253","split":"train","category":"polarity_flip","text":"Kaj besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0254","split":"train","category":"role_swap","text":"Elin besöker inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0255","split":"train","category":"exact_pos","text":"Kaj besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s5"]}
+{"qid":"train-0256","split":"train","category":"polarity_flip","text":"Kaj besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0257","split":"train","category":"role_swap","text":"Bror besöker Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0258","split":"train","category":"exact_neg","text":"Greta ringer inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s6"]}
+{"qid":"train-0259","split":"train","category":"polarity_flip","text":"Greta ringer Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0260","split":"train","category":"role_swap","text":"Elin ringer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f22-s0"]}
+{"qid":"train-0261","split":"train","category":"exact_neg","text":"Ines besöker inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f16","relevant_ids":["f16-s7"]}
+{"qid":"train-0262","split":"train","category":"polarity_flip","text":"Ines besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0263","split":"train","category":"role_swap","text":"Greta besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0264","split":"train","category":"exact_pos","text":"Dag ser Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s0"]}
+{"qid":"train-0265","split":"train","category":"polarity_flip","text":"Dag ser inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0266","split":"train","category":"role_swap","text":"Elin ser Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s1"]}
+{"qid":"train-0267","split":"train","category":"exact_pos","text":"Elin ser Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s1"]}
+{"qid":"train-0268","split":"train","category":"polarity_flip","text":"Elin ser inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0269","split":"train","category":"role_swap","text":"Dag ser Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s0"]}
+{"qid":"train-0270","split":"train","category":"exact_pos","text":"Greta ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s2"]}
+{"qid":"train-0271","split":"train","category":"polarity_flip","text":"Greta ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0272","split":"train","category":"role_swap","text":"Bror ringer Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s3"]}
+{"qid":"train-0273","split":"train","category":"exact_pos","text":"Bror ringer Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s3"]}
+{"qid":"train-0274","split":"train","category":"polarity_flip","text":"Bror ringer inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0275","split":"train","category":"role_swap","text":"Greta ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s2"]}
+{"qid":"train-0276","split":"train","category":"exact_neg","text":"Jon kritiserar inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s4"]}
+{"qid":"train-0277","split":"train","category":"polarity_flip","text":"Jon kritiserar Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0278","split":"train","category":"role_swap","text":"Alva kritiserar inte Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s5"]}
+{"qid":"train-0279","split":"train","category":"exact_neg","text":"Alva kritiserar inte Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s5"]}
+{"qid":"train-0280","split":"train","category":"polarity_flip","text":"Alva kritiserar Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0281","split":"train","category":"role_swap","text":"Jon kritiserar inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s4"]}
+{"qid":"train-0282","split":"train","category":"exact_pos","text":"Dag ser Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s6"]}
+{"qid":"train-0283","split":"train","category":"polarity_flip","text":"Dag ser inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0284","split":"train","category":"role_swap","text":"Alva ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0285","split":"train","category":"exact_neg","text":"Lova ser inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f17","relevant_ids":["f17-s7"]}
+{"qid":"train-0286","split":"train","category":"polarity_flip","text":"Lova ser Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0287","split":"train","category":"role_swap","text":"Hugo ser inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f17","relevant_ids":[]}
+{"qid":"train-0288","split":"train","category":"exact_neg","text":"Jon följer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s0"]}
+{"qid":"train-0289","split":"train","category":"polarity_flip","text":"Jon följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0290","split":"train","category":"role_swap","text":"Greta följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0291","split":"train","category":"exact_pos","text":"Greta följer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s1"]}
+{"qid":"train-0292","split":"train","category":"polarity_flip","text":"Greta följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0293","split":"train","category":"role_swap","text":"Jon följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0294","split":"train","category":"exact_pos","text":"Bror följer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s2"]}
+{"qid":"train-0295","split":"train","category":"polarity_flip","text":"Bror följer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0296","split":"train","category":"role_swap","text":"Frej följer Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0297","split":"train","category":"exact_neg","text":"Elin kritiserar inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s3"]}
+{"qid":"train-0298","split":"train","category":"polarity_flip","text":"Elin kritiserar Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0299","split":"train","category":"role_swap","text":"Dag kritiserar inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0300","split":"train","category":"exact_pos","text":"Bror kritiserar Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s4"]}
+{"qid":"train-0301","split":"train","category":"polarity_flip","text":"Bror kritiserar inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0302","split":"train","category":"role_swap","text":"Hugo kritiserar Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s5"]}
+{"qid":"train-0303","split":"train","category":"exact_pos","text":"Hugo kritiserar Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s5"]}
+{"qid":"train-0304","split":"train","category":"polarity_flip","text":"Hugo kritiserar inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0305","split":"train","category":"role_swap","text":"Bror kritiserar Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s4"]}
+{"qid":"train-0306","split":"train","category":"exact_pos","text":"Frej ser Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s6"]}
+{"qid":"train-0307","split":"train","category":"polarity_flip","text":"Frej ser inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0308","split":"train","category":"role_swap","text":"Hugo ser Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s7"]}
+{"qid":"train-0309","split":"train","category":"exact_pos","text":"Hugo ser Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s7"]}
+{"qid":"train-0310","split":"train","category":"polarity_flip","text":"Hugo ser inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f18","relevant_ids":[]}
+{"qid":"train-0311","split":"train","category":"role_swap","text":"Frej ser Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f18","relevant_ids":["f18-s6"]}
+{"qid":"train-0312","split":"train","category":"exact_pos","text":"Jon besöker Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s0"]}
+{"qid":"train-0313","split":"train","category":"polarity_flip","text":"Jon besöker inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0314","split":"train","category":"role_swap","text":"Greta besöker Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f10-s0"]}
+{"qid":"train-0315","split":"train","category":"exact_pos","text":"Bror besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s1"]}
+{"qid":"train-0316","split":"train","category":"polarity_flip","text":"Bror besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0317","split":"train","category":"role_swap","text":"Frej besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0318","split":"train","category":"exact_neg","text":"Frej besöker inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s2"]}
+{"qid":"train-0319","split":"train","category":"polarity_flip","text":"Frej besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0320","split":"train","category":"role_swap","text":"Bror besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0321","split":"train","category":"exact_neg","text":"Kaj följer inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s3"]}
+{"qid":"train-0322","split":"train","category":"polarity_flip","text":"Kaj följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0323","split":"train","category":"role_swap","text":"Hugo följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0324","split":"train","category":"exact_pos","text":"Lova ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s4"]}
+{"qid":"train-0325","split":"train","category":"polarity_flip","text":"Lova ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0326","split":"train","category":"role_swap","text":"Bror ringer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f30-s4"]}
+{"qid":"train-0327","split":"train","category":"exact_neg","text":"Cora besöker inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s5"]}
+{"qid":"train-0328","split":"train","category":"polarity_flip","text":"Cora besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0329","split":"train","category":"role_swap","text":"Greta besöker inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0330","split":"train","category":"exact_neg","text":"Hugo följer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s6"]}
+{"qid":"train-0331","split":"train","category":"polarity_flip","text":"Hugo följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0332","split":"train","category":"role_swap","text":"Greta följer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0333","split":"train","category":"exact_pos","text":"Greta följer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f19","relevant_ids":["f19-s7"]}
+{"qid":"train-0334","split":"train","category":"polarity_flip","text":"Greta följer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0335","split":"train","category":"role_swap","text":"Hugo följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f19","relevant_ids":[]}
+{"qid":"train-0336","split":"train","category":"exact_neg","text":"Elin ringer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s0"]}
+{"qid":"train-0337","split":"train","category":"polarity_flip","text":"Elin ringer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0338","split":"train","category":"role_swap","text":"Greta ringer inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f16-s6"]}
+{"qid":"train-0339","split":"train","category":"exact_neg","text":"Kaj kritiserar inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s1"]}
+{"qid":"train-0340","split":"train","category":"polarity_flip","text":"Kaj kritiserar Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0341","split":"train","category":"role_swap","text":"Elin kritiserar inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0342","split":"train","category":"exact_neg","text":"Cora besöker inte Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s2"]}
+{"qid":"train-0343","split":"train","category":"polarity_flip","text":"Cora besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0344","split":"train","category":"role_swap","text":"Lova besöker inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0345","split":"train","category":"exact_pos","text":"Lova besöker Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s3"]}
+{"qid":"train-0346","split":"train","category":"polarity_flip","text":"Lova besöker inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0347","split":"train","category":"role_swap","text":"Cora besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0348","split":"train","category":"exact_pos","text":"Bror ringer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s4"]}
+{"qid":"train-0349","split":"train","category":"polarity_flip","text":"Bror ringer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0350","split":"train","category":"role_swap","text":"Jon ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s5"]}
+{"qid":"train-0351","split":"train","category":"exact_pos","text":"Jon ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s5"]}
+{"qid":"train-0352","split":"train","category":"polarity_flip","text":"Jon ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0353","split":"train","category":"role_swap","text":"Bror ringer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s4"]}
+{"qid":"train-0354","split":"train","category":"exact_neg","text":"Jon hjälper inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s6"]}
+{"qid":"train-0355","split":"train","category":"polarity_flip","text":"Jon hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0356","split":"train","category":"role_swap","text":"Bror hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0357","split":"train","category":"exact_pos","text":"Bror hjälper Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f22","relevant_ids":["f22-s7"]}
+{"qid":"train-0358","split":"train","category":"polarity_flip","text":"Bror hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0359","split":"train","category":"role_swap","text":"Jon hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0360","split":"train","category":"exact_pos","text":"Cora kritiserar Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s0"]}
+{"qid":"train-0361","split":"train","category":"polarity_flip","text":"Cora kritiserar inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0362","split":"train","category":"role_swap","text":"Elin kritiserar Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f28-s4"]}
+{"qid":"train-0363","split":"train","category":"exact_neg","text":"Alva ser inte Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s1"]}
+{"qid":"train-0364","split":"train","category":"polarity_flip","text":"Alva ser Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0365","split":"train","category":"role_swap","text":"Jon ser inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0366","split":"train","category":"exact_pos","text":"Kaj ser Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s2"]}
+{"qid":"train-0367","split":"train","category":"polarity_flip","text":"Kaj ser inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0368","split":"train","category":"role_swap","text":"Greta ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f15-s0"]}
+{"qid":"train-0369","split":"train","category":"exact_pos","text":"Ines besöker Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s3"]}
+{"qid":"train-0370","split":"train","category":"polarity_flip","text":"Ines besöker inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0371","split":"train","category":"role_swap","text":"Cora besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0372","split":"train","category":"exact_pos","text":"Frej ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s4"]}
+{"qid":"train-0373","split":"train","category":"polarity_flip","text":"Frej ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0374","split":"train","category":"role_swap","text":"Bror ringer Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0375","split":"train","category":"exact_neg","text":"Bror ringer inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s5"]}
+{"qid":"train-0376","split":"train","category":"polarity_flip","text":"Bror ringer Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0377","split":"train","category":"role_swap","text":"Frej ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0378","split":"train","category":"exact_pos","text":"Dag ringer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s6"]}
+{"qid":"train-0379","split":"train","category":"polarity_flip","text":"Dag ringer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0380","split":"train","category":"role_swap","text":"Ines ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0381","split":"train","category":"exact_pos","text":"Hugo ser Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f23","relevant_ids":["f23-s7"]}
+{"qid":"train-0382","split":"train","category":"polarity_flip","text":"Hugo ser inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0383","split":"train","category":"role_swap","text":"Kaj ser Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f23","relevant_ids":[]}
+{"qid":"train-0384","split":"train","category":"exact_pos","text":"Hugo besöker Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s0"]}
+{"qid":"train-0385","split":"train","category":"polarity_flip","text":"Hugo besöker inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0386","split":"train","category":"role_swap","text":"Greta besöker Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0387","split":"train","category":"exact_pos","text":"Cora ringer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s1"]}
+{"qid":"train-0388","split":"train","category":"polarity_flip","text":"Cora ringer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0389","split":"train","category":"role_swap","text":"Jon ringer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0390","split":"train","category":"exact_pos","text":"Greta ringer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s2"]}
+{"qid":"train-0391","split":"train","category":"polarity_flip","text":"Greta ringer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0392","split":"train","category":"role_swap","text":"Alva ringer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0393","split":"train","category":"exact_neg","text":"Greta kritiserar inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s3"]}
+{"qid":"train-0394","split":"train","category":"polarity_flip","text":"Greta kritiserar Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0395","split":"train","category":"role_swap","text":"Hugo kritiserar inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0396","split":"train","category":"exact_neg","text":"Bror besöker inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s4"]}
+{"qid":"train-0397","split":"train","category":"polarity_flip","text":"Bror besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0398","split":"train","category":"role_swap","text":"Greta besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0399","split":"train","category":"exact_pos","text":"Frej besöker Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s5"]}
+{"qid":"train-0400","split":"train","category":"polarity_flip","text":"Frej besöker inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0401","split":"train","category":"role_swap","text":"Dag besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s6"]}
+{"qid":"train-0402","split":"train","category":"exact_pos","text":"Dag besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s6"]}
+{"qid":"train-0403","split":"train","category":"polarity_flip","text":"Dag besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0404","split":"train","category":"role_swap","text":"Frej besöker Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s5"]}
+{"qid":"train-0405","split":"train","category":"exact_neg","text":"Bror följer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f24","relevant_ids":["f24-s7"]}
+{"qid":"train-0406","split":"train","category":"polarity_flip","text":"Bror följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0407","split":"train","category":"role_swap","text":"Greta följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0408","split":"train","category":"exact_pos","text":"Alva ringer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s0"]}
+{"qid":"train-0409","split":"train","category":"polarity_flip","text":"Alva ringer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0410","split":"train","category":"role_swap","text":"Elin ringer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0411","split":"train","category":"exact_pos","text":"Cora följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s1"]}
+{"qid":"train-0412","split":"train","category":"polarity_flip","text":"Cora följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0413","split":"train","category":"role_swap","text":"Bror följer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0414","split":"train","category":"exact_pos","text":"Kaj följer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s2"]}
+{"qid":"train-0415","split":"train","category":"polarity_flip","text":"Kaj följer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0416","split":"train","category":"role_swap","text":"Frej följer Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0417","split":"train","category":"exact_pos","text":"Frej besöker Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s3"]}
+{"qid":"train-0418","split":"train","category":"polarity_flip","text":"Frej besöker inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0419","split":"train","category":"role_swap","text":"Lova besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f15-s4"]}
+{"qid":"train-0420","split":"train","category":"exact_pos","text":"Cora följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s4"]}
+{"qid":"train-0421","split":"train","category":"polarity_flip","text":"Cora följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0422","split":"train","category":"role_swap","text":"Kaj följer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0423","split":"train","category":"exact_pos","text":"Dag följer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s5"]}
+{"qid":"train-0424","split":"train","category":"polarity_flip","text":"Dag följer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0425","split":"train","category":"role_swap","text":"Kaj följer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0426","split":"train","category":"exact_pos","text":"Hugo besöker Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s6"]}
+{"qid":"train-0427","split":"train","category":"polarity_flip","text":"Hugo besöker inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0428","split":"train","category":"role_swap","text":"Jon besöker Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s7"]}
+{"qid":"train-0429","split":"train","category":"exact_pos","text":"Jon besöker Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s7"]}
+{"qid":"train-0430","split":"train","category":"polarity_flip","text":"Jon besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f25","relevant_ids":[]}
+{"qid":"train-0431","split":"train","category":"role_swap","text":"Hugo besöker Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f25","relevant_ids":["f25-s6"]}
+{"qid":"train-0432","split":"train","category":"exact_pos","text":"Elin följer Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s0"]}
+{"qid":"train-0433","split":"train","category":"polarity_flip","text":"Elin följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0434","split":"train","category":"role_swap","text":"Jon följer Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0435","split":"train","category":"exact_neg","text":"Lova besöker inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s1"]}
+{"qid":"train-0436","split":"train","category":"polarity_flip","text":"Lova besöker Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0437","split":"train","category":"role_swap","text":"Alva besöker inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0438","split":"train","category":"exact_pos","text":"Hugo följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s2"]}
+{"qid":"train-0439","split":"train","category":"polarity_flip","text":"Hugo följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0440","split":"train","category":"role_swap","text":"Bror följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0441","split":"train","category":"exact_pos","text":"Greta följer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s3"]}
+{"qid":"train-0442","split":"train","category":"polarity_flip","text":"Greta följer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0443","split":"train","category":"role_swap","text":"Elin följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0444","split":"train","category":"exact_pos","text":"Hugo ringer Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s4"]}
+{"qid":"train-0445","split":"train","category":"polarity_flip","text":"Hugo ringer inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0446","split":"train","category":"role_swap","text":"Dag ringer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0447","split":"train","category":"exact_pos","text":"Greta kritiserar Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s5"]}
+{"qid":"train-0448","split":"train","category":"polarity_flip","text":"Greta kritiserar inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0449","split":"train","category":"role_swap","text":"Jon kritiserar Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0450","split":"train","category":"exact_neg","text":"Frej ringer inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s6"]}
+{"qid":"train-0451","split":"train","category":"polarity_flip","text":"Frej ringer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0452","split":"train","category":"role_swap","text":"Hugo ringer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0453","split":"train","category":"exact_pos","text":"Hugo ringer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f26","relevant_ids":["f26-s7"]}
+{"qid":"train-0454","split":"train","category":"polarity_flip","text":"Hugo ringer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0455","split":"train","category":"role_swap","text":"Frej ringer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f26","relevant_ids":[]}
+{"qid":"train-0456","split":"train","category":"exact_pos","text":"Hugo ser Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s0"]}
+{"qid":"train-0457","split":"train","category":"polarity_flip","text":"Hugo ser inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0458","split":"train","category":"role_swap","text":"Bror ser Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f05-s0"]}
+{"qid":"train-0459","split":"train","category":"exact_pos","text":"Dag hjälper Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s1"]}
+{"qid":"train-0460","split":"train","category":"polarity_flip","text":"Dag hjälper inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0461","split":"train","category":"role_swap","text":"Alva hjälper Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f01-s5"]}
+{"qid":"train-0462","split":"train","category":"exact_pos","text":"Hugo kritiserar Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s2"]}
+{"qid":"train-0463","split":"train","category":"polarity_flip","text":"Hugo kritiserar inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0464","split":"train","category":"role_swap","text":"Elin kritiserar Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f04-s5"]}
+{"qid":"train-0465","split":"train","category":"exact_pos","text":"Ines besöker Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s3"]}
+{"qid":"train-0466","split":"train","category":"polarity_flip","text":"Ines besöker inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0467","split":"train","category":"role_swap","text":"Dag besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0468","split":"train","category":"exact_neg","text":"Elin ser inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s4"]}
+{"qid":"train-0469","split":"train","category":"polarity_flip","text":"Elin ser Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0470","split":"train","category":"role_swap","text":"Frej ser inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f12-s6"]}
+{"qid":"train-0471","split":"train","category":"exact_neg","text":"Greta ringer inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s5"]}
+{"qid":"train-0472","split":"train","category":"polarity_flip","text":"Greta ringer Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0473","split":"train","category":"role_swap","text":"Frej ringer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s6"]}
+{"qid":"train-0474","split":"train","category":"exact_neg","text":"Frej ringer inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s6"]}
+{"qid":"train-0475","split":"train","category":"polarity_flip","text":"Frej ringer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0476","split":"train","category":"role_swap","text":"Greta ringer inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s5"]}
+{"qid":"train-0477","split":"train","category":"exact_pos","text":"Greta besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f27","relevant_ids":["f27-s7"]}
+{"qid":"train-0478","split":"train","category":"polarity_flip","text":"Greta besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0479","split":"train","category":"role_swap","text":"Bror besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f27","relevant_ids":[]}
+{"qid":"train-0480","split":"train","category":"exact_pos","text":"Lova följer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s0"]}
+{"qid":"train-0481","split":"train","category":"polarity_flip","text":"Lova följer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0482","split":"train","category":"role_swap","text":"Frej följer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0483","split":"train","category":"exact_pos","text":"Lova ser Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s1"]}
+{"qid":"train-0484","split":"train","category":"polarity_flip","text":"Lova ser inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0485","split":"train","category":"role_swap","text":"Greta ser Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0486","split":"train","category":"exact_pos","text":"Elin besöker Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s2"]}
+{"qid":"train-0487","split":"train","category":"polarity_flip","text":"Elin besöker inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0488","split":"train","category":"role_swap","text":"Jon besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0489","split":"train","category":"exact_pos","text":"Hugo hjälper Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s3"]}
+{"qid":"train-0490","split":"train","category":"polarity_flip","text":"Hugo hjälper inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0491","split":"train","category":"role_swap","text":"Dag hjälper Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0492","split":"train","category":"exact_pos","text":"Elin kritiserar Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s4"]}
+{"qid":"train-0493","split":"train","category":"polarity_flip","text":"Elin kritiserar inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0494","split":"train","category":"role_swap","text":"Cora kritiserar Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f23-s0"]}
+{"qid":"train-0495","split":"train","category":"exact_pos","text":"Ines hjälper Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s5"]}
+{"qid":"train-0496","split":"train","category":"polarity_flip","text":"Ines hjälper inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0497","split":"train","category":"role_swap","text":"Cora hjälper Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0498","split":"train","category":"exact_pos","text":"Bror hjälper Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s6"]}
+{"qid":"train-0499","split":"train","category":"polarity_flip","text":"Bror hjälper inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0500","split":"train","category":"role_swap","text":"Dag hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0501","split":"train","category":"exact_neg","text":"Dag hjälper inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f28","relevant_ids":["f28-s7"]}
+{"qid":"train-0502","split":"train","category":"polarity_flip","text":"Dag hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0503","split":"train","category":"role_swap","text":"Bror hjälper inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f28","relevant_ids":[]}
+{"qid":"train-0504","split":"train","category":"exact_pos","text":"Ines följer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s0"]}
+{"qid":"train-0505","split":"train","category":"polarity_flip","text":"Ines följer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0506","split":"train","category":"role_swap","text":"Frej följer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s1"]}
+{"qid":"train-0507","split":"train","category":"exact_pos","text":"Frej följer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s1"]}
+{"qid":"train-0508","split":"train","category":"polarity_flip","text":"Frej följer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0509","split":"train","category":"role_swap","text":"Ines följer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s0"]}
+{"qid":"train-0510","split":"train","category":"exact_pos","text":"Dag ringer Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s2"]}
+{"qid":"train-0511","split":"train","category":"polarity_flip","text":"Dag ringer inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0512","split":"train","category":"role_swap","text":"Frej ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0513","split":"train","category":"exact_neg","text":"Kaj ringer inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s3"]}
+{"qid":"train-0514","split":"train","category":"polarity_flip","text":"Kaj ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0515","split":"train","category":"role_swap","text":"Dag ringer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0516","split":"train","category":"exact_pos","text":"Dag ringer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s4"]}
+{"qid":"train-0517","split":"train","category":"polarity_flip","text":"Dag ringer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0518","split":"train","category":"role_swap","text":"Kaj ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0519","split":"train","category":"exact_neg","text":"Bror besöker inte Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s5"]}
+{"qid":"train-0520","split":"train","category":"polarity_flip","text":"Bror besöker Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0521","split":"train","category":"role_swap","text":"Cora besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0522","split":"train","category":"exact_pos","text":"Cora besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s6"]}
+{"qid":"train-0523","split":"train","category":"polarity_flip","text":"Cora besöker inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0524","split":"train","category":"role_swap","text":"Bror besöker Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0525","split":"train","category":"exact_pos","text":"Elin hjälper Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f29","relevant_ids":["f29-s7"]}
+{"qid":"train-0526","split":"train","category":"polarity_flip","text":"Elin hjälper inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0527","split":"train","category":"role_swap","text":"Alva hjälper Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0528","split":"train","category":"exact_neg","text":"Greta besöker inte Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s0"]}
+{"qid":"train-0529","split":"train","category":"polarity_flip","text":"Greta besöker Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0530","split":"train","category":"role_swap","text":"Kaj besöker inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s1"]}
+{"qid":"train-0531","split":"train","category":"exact_neg","text":"Kaj besöker inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s1"]}
+{"qid":"train-0532","split":"train","category":"polarity_flip","text":"Kaj besöker Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0533","split":"train","category":"role_swap","text":"Greta besöker inte Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s0"]}
+{"qid":"train-0534","split":"train","category":"exact_neg","text":"Elin hjälper inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s2"]}
+{"qid":"train-0535","split":"train","category":"polarity_flip","text":"Elin hjälper Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0536","split":"train","category":"role_swap","text":"Dag hjälper inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0537","split":"train","category":"exact_pos","text":"Dag hjälper Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s3"]}
+{"qid":"train-0538","split":"train","category":"polarity_flip","text":"Dag hjälper inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0539","split":"train","category":"role_swap","text":"Elin hjälper Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0540","split":"train","category":"exact_pos","text":"Bror ringer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s4"]}
+{"qid":"train-0541","split":"train","category":"polarity_flip","text":"Bror ringer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0542","split":"train","category":"role_swap","text":"Lova ringer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f19-s4"]}
+{"qid":"train-0543","split":"train","category":"exact_neg","text":"Lova följer inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s5"]}
+{"qid":"train-0544","split":"train","category":"polarity_flip","text":"Lova följer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0545","split":"train","category":"role_swap","text":"Dag följer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0546","split":"train","category":"exact_pos","text":"Alva besöker Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s6"]}
+{"qid":"train-0547","split":"train","category":"polarity_flip","text":"Alva besöker inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0548","split":"train","category":"role_swap","text":"Ines besöker Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0549","split":"train","category":"exact_pos","text":"Alva besöker Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f30","relevant_ids":["f30-s7"]}
+{"qid":"train-0550","split":"train","category":"polarity_flip","text":"Alva besöker inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0551","split":"train","category":"role_swap","text":"Frej besöker Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f30","relevant_ids":[]}
+{"qid":"train-0552","split":"train","category":"exact_pos","text":"Cora hjälper Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s0"]}
+{"qid":"train-0553","split":"train","category":"polarity_flip","text":"Cora hjälper inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0554","split":"train","category":"role_swap","text":"Hugo hjälper Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0555","split":"train","category":"exact_pos","text":"Jon ringer Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s1"]}
+{"qid":"train-0556","split":"train","category":"polarity_flip","text":"Jon ringer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0557","split":"train","category":"role_swap","text":"Alva ringer Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0558","split":"train","category":"exact_neg","text":"Alva ringer inte Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s2"]}
+{"qid":"train-0559","split":"train","category":"polarity_flip","text":"Alva ringer Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0560","split":"train","category":"role_swap","text":"Jon ringer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0561","split":"train","category":"exact_neg","text":"Lova ser inte Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s3"]}
+{"qid":"train-0562","split":"train","category":"polarity_flip","text":"Lova ser Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0563","split":"train","category":"role_swap","text":"Frej ser inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0564","split":"train","category":"exact_pos","text":"Elin ser Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s4"]}
+{"qid":"train-0565","split":"train","category":"polarity_flip","text":"Elin ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0566","split":"train","category":"role_swap","text":"Ines ser Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0567","split":"train","category":"exact_neg","text":"Ines ser inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s5"]}
+{"qid":"train-0568","split":"train","category":"polarity_flip","text":"Ines ser Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0569","split":"train","category":"role_swap","text":"Elin ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0570","split":"train","category":"exact_pos","text":"Alva ringer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s6"]}
+{"qid":"train-0571","split":"train","category":"polarity_flip","text":"Alva ringer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0572","split":"train","category":"role_swap","text":"Ines ringer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0573","split":"train","category":"exact_neg","text":"Ines ringer inte Alva.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f31","relevant_ids":["f31-s7"]}
+{"qid":"train-0574","split":"train","category":"polarity_flip","text":"Ines ringer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0575","split":"train","category":"role_swap","text":"Alva ringer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f31","relevant_ids":[]}
+{"qid":"train-0576","split":"train","category":"exact_pos","text":"Ines besöker Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s0"]}
+{"qid":"train-0577","split":"train","category":"polarity_flip","text":"Ines besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0578","split":"train","category":"role_swap","text":"Hugo besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0579","split":"train","category":"exact_pos","text":"Ines ringer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s1"]}
+{"qid":"train-0580","split":"train","category":"polarity_flip","text":"Ines ringer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0581","split":"train","category":"role_swap","text":"Hugo ringer Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0582","split":"train","category":"exact_neg","text":"Cora ser inte Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s2"]}
+{"qid":"train-0583","split":"train","category":"polarity_flip","text":"Cora ser Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0584","split":"train","category":"role_swap","text":"Bror ser inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0585","split":"train","category":"exact_pos","text":"Hugo ser Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s3"]}
+{"qid":"train-0586","split":"train","category":"polarity_flip","text":"Hugo ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0587","split":"train","category":"role_swap","text":"Ines ser Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0588","split":"train","category":"exact_neg","text":"Jon hjälper inte Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s4"]}
+{"qid":"train-0589","split":"train","category":"polarity_flip","text":"Jon hjälper Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0590","split":"train","category":"role_swap","text":"Kaj hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0591","split":"train","category":"exact_pos","text":"Kaj hjälper Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s5"]}
+{"qid":"train-0592","split":"train","category":"polarity_flip","text":"Kaj hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0593","split":"train","category":"role_swap","text":"Jon hjälper Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0594","split":"train","category":"exact_neg","text":"Jon följer inte Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s6"]}
+{"qid":"train-0595","split":"train","category":"polarity_flip","text":"Jon följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0596","split":"train","category":"role_swap","text":"Hugo följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0597","split":"train","category":"exact_pos","text":"Kaj hjälper Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f32","relevant_ids":["f32-s7"]}
+{"qid":"train-0598","split":"train","category":"polarity_flip","text":"Kaj hjälper inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0599","split":"train","category":"role_swap","text":"Bror hjälper Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f32","relevant_ids":[]}
+{"qid":"train-0600","split":"train","category":"exact_pos","text":"Lova följer Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s0"]}
+{"qid":"train-0601","split":"train","category":"polarity_flip","text":"Lova följer inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0602","split":"train","category":"role_swap","text":"Cora följer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s1"]}
+{"qid":"train-0603","split":"train","category":"exact_pos","text":"Cora följer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s1"]}
+{"qid":"train-0604","split":"train","category":"polarity_flip","text":"Cora följer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0605","split":"train","category":"role_swap","text":"Lova följer Cora.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s0"]}
+{"qid":"train-0606","split":"train","category":"exact_pos","text":"Lova ringer Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s2"]}
+{"qid":"train-0607","split":"train","category":"polarity_flip","text":"Lova ringer inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0608","split":"train","category":"role_swap","text":"Elin ringer Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f07-s6"]}
+{"qid":"train-0609","split":"train","category":"exact_neg","text":"Dag besöker inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s3"]}
+{"qid":"train-0610","split":"train","category":"polarity_flip","text":"Dag besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0611","split":"train","category":"role_swap","text":"Elin besöker inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0612","split":"train","category":"exact_pos","text":"Elin besöker Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s4"]}
+{"qid":"train-0613","split":"train","category":"polarity_flip","text":"Elin besöker inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0614","split":"train","category":"role_swap","text":"Dag besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0615","split":"train","category":"exact_pos","text":"Hugo följer Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s5"]}
+{"qid":"train-0616","split":"train","category":"polarity_flip","text":"Hugo följer inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0617","split":"train","category":"role_swap","text":"Dag följer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s6"]}
+{"qid":"train-0618","split":"train","category":"exact_pos","text":"Dag följer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s6"]}
+{"qid":"train-0619","split":"train","category":"polarity_flip","text":"Dag följer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0620","split":"train","category":"role_swap","text":"Hugo följer Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s5"]}
+{"qid":"train-0621","split":"train","category":"exact_pos","text":"Lova ringer Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f33","relevant_ids":["f33-s7"]}
+{"qid":"train-0622","split":"train","category":"polarity_flip","text":"Lova ringer inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0623","split":"train","category":"role_swap","text":"Greta ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f33","relevant_ids":[]}
+{"qid":"train-0624","split":"train","category":"exact_pos","text":"Dag kritiserar Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s0"]}
+{"qid":"train-0625","split":"train","category":"polarity_flip","text":"Dag kritiserar inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0626","split":"train","category":"role_swap","text":"Elin kritiserar Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0627","split":"train","category":"exact_neg","text":"Ines hjälper inte Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s1"]}
+{"qid":"train-0628","split":"train","category":"polarity_flip","text":"Ines hjälper Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0629","split":"train","category":"role_swap","text":"Kaj hjälper inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0630","split":"train","category":"exact_pos","text":"Dag följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s2"]}
+{"qid":"train-0631","split":"train","category":"polarity_flip","text":"Dag följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0632","split":"train","category":"role_swap","text":"Bror följer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0633","split":"train","category":"exact_pos","text":"Greta kritiserar Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s3"]}
+{"qid":"train-0634","split":"train","category":"polarity_flip","text":"Greta kritiserar inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0635","split":"train","category":"role_swap","text":"Ines kritiserar Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0636","split":"train","category":"exact_pos","text":"Ines följer Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s4"]}
+{"qid":"train-0637","split":"train","category":"polarity_flip","text":"Ines följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0638","split":"train","category":"role_swap","text":"Bror följer Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f08-s2"]}
+{"qid":"train-0639","split":"train","category":"exact_pos","text":"Lova besöker Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s5"]}
+{"qid":"train-0640","split":"train","category":"polarity_flip","text":"Lova besöker inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0641","split":"train","category":"role_swap","text":"Dag besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0642","split":"train","category":"exact_neg","text":"Bror ser inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s6"]}
+{"qid":"train-0643","split":"train","category":"polarity_flip","text":"Bror ser Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0644","split":"train","category":"role_swap","text":"Elin ser inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0645","split":"train","category":"exact_pos","text":"Frej ser Ines.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f35-s7"]}
+{"qid":"train-0646","split":"train","category":"polarity_flip","text":"Frej ser inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f35","relevant_ids":[]}
+{"qid":"train-0647","split":"train","category":"role_swap","text":"Ines ser Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f35","relevant_ids":["f38-s5"]}
+{"qid":"train-0648","split":"train","category":"exact_pos","text":"Greta kritiserar Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s0"]}
+{"qid":"train-0649","split":"train","category":"polarity_flip","text":"Greta kritiserar inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0650","split":"train","category":"role_swap","text":"Bror kritiserar Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0651","split":"train","category":"exact_pos","text":"Kaj ringer Hugo.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s1"]}
+{"qid":"train-0652","split":"train","category":"polarity_flip","text":"Kaj ringer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0653","split":"train","category":"role_swap","text":"Hugo ringer Kaj.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f03-s7"]}
+{"qid":"train-0654","split":"train","category":"exact_neg","text":"Bror ser inte Greta.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s2"]}
+{"qid":"train-0655","split":"train","category":"polarity_flip","text":"Bror ser Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0656","split":"train","category":"role_swap","text":"Greta ser inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0657","split":"train","category":"exact_pos","text":"Bror besöker Jon.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s3"]}
+{"qid":"train-0658","split":"train","category":"polarity_flip","text":"Bror besöker inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0659","split":"train","category":"role_swap","text":"Jon besöker Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f20-s5"]}
+{"qid":"train-0660","split":"train","category":"exact_neg","text":"Ines ringer inte Lova.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s4"]}
+{"qid":"train-0661","split":"train","category":"polarity_flip","text":"Ines ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0662","split":"train","category":"role_swap","text":"Lova ringer inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0663","split":"train","category":"exact_pos","text":"Frej hjälper Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s5"]}
+{"qid":"train-0664","split":"train","category":"polarity_flip","text":"Frej hjälper inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0665","split":"train","category":"role_swap","text":"Dag hjälper Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0666","split":"train","category":"exact_neg","text":"Greta hjälper inte Elin.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s6"]}
+{"qid":"train-0667","split":"train","category":"polarity_flip","text":"Greta hjälper Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0668","split":"train","category":"role_swap","text":"Elin hjälper inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0669","split":"train","category":"exact_pos","text":"Kaj kritiserar Frej.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"f39","relevant_ids":["f39-s7"]}
+{"qid":"train-0670","split":"train","category":"polarity_flip","text":"Kaj kritiserar inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0671","split":"train","category":"role_swap","text":"Frej kritiserar Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"f39","relevant_ids":[]}
+{"qid":"train-0672","split":"train","category":"unseen_combination","text":"Dag kritiserar Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-0","relevant_ids":[]}
+{"qid":"train-0673","split":"train","category":"unseen_combination","text":"Alva följer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-1","relevant_ids":[]}
+{"qid":"train-0674","split":"train","category":"unseen_combination","text":"Greta besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-2","relevant_ids":[]}
+{"qid":"train-0675","split":"train","category":"unseen_combination","text":"Dag hjälper Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-3","relevant_ids":[]}
+{"qid":"train-0676","split":"train","category":"unseen_combination","text":"Alva hjälper Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-4","relevant_ids":[]}
+{"qid":"train-0677","split":"train","category":"unseen_combination","text":"Lova hjälper Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-5","relevant_ids":[]}
+{"qid":"train-0678","split":"train","category":"unseen_combination","text":"Elin besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-6","relevant_ids":[]}
+{"qid":"train-0679","split":"train","category":"unseen_combination","text":"Jon besöker inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-7","relevant_ids":[]}
+{"qid":"train-0680","split":"train","category":"unseen_combination","text":"Kaj följer Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-8","relevant_ids":[]}
+{"qid":"train-0681","split":"train","category":"unseen_combination","text":"Greta besöker Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-9","relevant_ids":[]}
+{"qid":"train-0682","split":"train","category":"unseen_combination","text":"Kaj besöker Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-10","relevant_ids":[]}
+{"qid":"train-0683","split":"train","category":"unseen_combination","text":"Hugo ringer Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-11","relevant_ids":[]}
+{"qid":"train-0684","split":"train","category":"unseen_combination","text":"Ines hjälper Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-12","relevant_ids":[]}
+{"qid":"train-0685","split":"train","category":"unseen_combination","text":"Hugo ser Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-13","relevant_ids":[]}
+{"qid":"train-0686","split":"train","category":"unseen_combination","text":"Greta kritiserar inte Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-14","relevant_ids":[]}
+{"qid":"train-0687","split":"train","category":"unseen_combination","text":"Alva hjälper inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-15","relevant_ids":[]}
+{"qid":"train-0688","split":"train","category":"unseen_combination","text":"Lova besöker inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-16","relevant_ids":[]}
+{"qid":"train-0689","split":"train","category":"unseen_combination","text":"Lova besöker Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-17","relevant_ids":[]}
+{"qid":"train-0690","split":"train","category":"unseen_combination","text":"Lova kritiserar Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-18","relevant_ids":[]}
+{"qid":"train-0691","split":"train","category":"unseen_combination","text":"Jon ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-19","relevant_ids":[]}
+{"qid":"train-0692","split":"train","category":"unseen_combination","text":"Hugo besöker Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-20","relevant_ids":[]}
+{"qid":"train-0693","split":"train","category":"unseen_combination","text":"Jon ringer Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-21","relevant_ids":[]}
+{"qid":"train-0694","split":"train","category":"unseen_combination","text":"Greta ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-22","relevant_ids":[]}
+{"qid":"train-0695","split":"train","category":"unseen_combination","text":"Greta besöker Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-23","relevant_ids":[]}
+{"qid":"train-0696","split":"train","category":"unseen_combination","text":"Alva besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-24","relevant_ids":[]}
+{"qid":"train-0697","split":"train","category":"unseen_combination","text":"Alva följer Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-25","relevant_ids":[]}
+{"qid":"train-0698","split":"train","category":"unseen_combination","text":"Kaj besöker Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-26","relevant_ids":[]}
+{"qid":"train-0699","split":"train","category":"unseen_combination","text":"Kaj besöker Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-27","relevant_ids":[]}
+{"qid":"train-0700","split":"train","category":"unseen_combination","text":"Kaj hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-28","relevant_ids":[]}
+{"qid":"train-0701","split":"train","category":"unseen_combination","text":"Elin kritiserar inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-29","relevant_ids":[]}
+{"qid":"train-0702","split":"train","category":"unseen_combination","text":"Lova ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-30","relevant_ids":[]}
+{"qid":"train-0703","split":"train","category":"unseen_combination","text":"Elin kritiserar Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-31","relevant_ids":[]}
+{"qid":"train-0704","split":"train","category":"unseen_combination","text":"Dag hjälper inte Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-32","relevant_ids":[]}
+{"qid":"train-0705","split":"train","category":"unseen_combination","text":"Lova kritiserar Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-33","relevant_ids":[]}
+{"qid":"train-0706","split":"train","category":"unseen_combination","text":"Elin följer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-34","relevant_ids":[]}
+{"qid":"train-0707","split":"train","category":"unseen_combination","text":"Cora ringer Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-35","relevant_ids":[]}
+{"qid":"train-0708","split":"train","category":"unseen_combination","text":"Greta följer Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-36","relevant_ids":[]}
+{"qid":"train-0709","split":"train","category":"unseen_combination","text":"Greta ser inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-37","relevant_ids":[]}
+{"qid":"train-0710","split":"train","category":"unseen_combination","text":"Kaj följer Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-38","relevant_ids":[]}
+{"qid":"train-0711","split":"train","category":"unseen_combination","text":"Alva ringer Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-39","relevant_ids":[]}
+{"qid":"train-0712","split":"train","category":"unseen_combination","text":"Ines ringer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-40","relevant_ids":[]}
+{"qid":"train-0713","split":"train","category":"unseen_combination","text":"Jon hjälper Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-41","relevant_ids":[]}
+{"qid":"train-0714","split":"train","category":"unseen_combination","text":"Frej besöker inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-42","relevant_ids":[]}
+{"qid":"train-0715","split":"train","category":"unseen_combination","text":"Hugo hjälper Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-43","relevant_ids":[]}
+{"qid":"train-0716","split":"train","category":"unseen_combination","text":"Jon ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-44","relevant_ids":[]}
+{"qid":"train-0717","split":"train","category":"unseen_combination","text":"Elin kritiserar Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-45","relevant_ids":[]}
+{"qid":"train-0718","split":"train","category":"unseen_combination","text":"Elin besöker Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-46","relevant_ids":[]}
+{"qid":"train-0719","split":"train","category":"unseen_combination","text":"Dag ser Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-47","relevant_ids":[]}
+{"qid":"train-0720","split":"train","category":"unseen_combination","text":"Hugo kritiserar Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-48","relevant_ids":[]}
+{"qid":"train-0721","split":"train","category":"unseen_combination","text":"Dag följer inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-49","relevant_ids":[]}
+{"qid":"train-0722","split":"train","category":"unseen_combination","text":"Frej följer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-50","relevant_ids":[]}
+{"qid":"train-0723","split":"train","category":"unseen_combination","text":"Ines följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-51","relevant_ids":[]}
+{"qid":"train-0724","split":"train","category":"unseen_combination","text":"Jon kritiserar Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-52","relevant_ids":[]}
+{"qid":"train-0725","split":"train","category":"unseen_combination","text":"Bror följer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-53","relevant_ids":[]}
+{"qid":"train-0726","split":"train","category":"unseen_combination","text":"Lova följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-54","relevant_ids":[]}
+{"qid":"train-0727","split":"train","category":"unseen_combination","text":"Dag kritiserar Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-55","relevant_ids":[]}
+{"qid":"train-0728","split":"train","category":"unseen_combination","text":"Lova besöker Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-56","relevant_ids":[]}
+{"qid":"train-0729","split":"train","category":"unseen_combination","text":"Frej ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-57","relevant_ids":[]}
+{"qid":"train-0730","split":"train","category":"unseen_combination","text":"Hugo besöker Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-58","relevant_ids":[]}
+{"qid":"train-0731","split":"train","category":"unseen_combination","text":"Frej hjälper inte Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-59","relevant_ids":[]}
+{"qid":"train-0732","split":"train","category":"unseen_combination","text":"Dag besöker Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-60","relevant_ids":[]}
+{"qid":"train-0733","split":"train","category":"unseen_combination","text":"Frej kritiserar inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-61","relevant_ids":[]}
+{"qid":"train-0734","split":"train","category":"unseen_combination","text":"Ines besöker Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-62","relevant_ids":[]}
+{"qid":"train-0735","split":"train","category":"unseen_combination","text":"Elin följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-63","relevant_ids":[]}
+{"qid":"train-0736","split":"train","category":"unseen_combination","text":"Kaj hjälper Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-64","relevant_ids":[]}
+{"qid":"train-0737","split":"train","category":"unseen_combination","text":"Elin hjälper Frej.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-65","relevant_ids":[]}
+{"qid":"train-0738","split":"train","category":"unseen_combination","text":"Jon kritiserar Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-66","relevant_ids":[]}
+{"qid":"train-0739","split":"train","category":"unseen_combination","text":"Alva kritiserar inte Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-67","relevant_ids":[]}
+{"qid":"train-0740","split":"train","category":"unseen_combination","text":"Greta ser Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-68","relevant_ids":[]}
+{"qid":"train-0741","split":"train","category":"unseen_combination","text":"Frej följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-69","relevant_ids":[]}
+{"qid":"train-0742","split":"train","category":"unseen_combination","text":"Frej ringer Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-70","relevant_ids":[]}
+{"qid":"train-0743","split":"train","category":"unseen_combination","text":"Bror hjälper Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-71","relevant_ids":[]}
+{"qid":"train-0744","split":"train","category":"unseen_combination","text":"Cora ringer inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-72","relevant_ids":[]}
+{"qid":"train-0745","split":"train","category":"unseen_combination","text":"Frej ser Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-73","relevant_ids":[]}
+{"qid":"train-0746","split":"train","category":"unseen_combination","text":"Dag kritiserar Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-74","relevant_ids":[]}
+{"qid":"train-0747","split":"train","category":"unseen_combination","text":"Bror ser Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-75","relevant_ids":[]}
+{"qid":"train-0748","split":"train","category":"unseen_combination","text":"Dag ser Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-76","relevant_ids":[]}
+{"qid":"train-0749","split":"train","category":"unseen_combination","text":"Frej ser Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-77","relevant_ids":[]}
+{"qid":"train-0750","split":"train","category":"unseen_combination","text":"Bror följer inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-78","relevant_ids":[]}
+{"qid":"train-0751","split":"train","category":"unseen_combination","text":"Ines ringer inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-79","relevant_ids":[]}
+{"qid":"train-0752","split":"train","category":"unseen_combination","text":"Jon ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-80","relevant_ids":[]}
+{"qid":"train-0753","split":"train","category":"unseen_combination","text":"Bror ringer inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-81","relevant_ids":[]}
+{"qid":"train-0754","split":"train","category":"unseen_combination","text":"Jon besöker Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-82","relevant_ids":[]}
+{"qid":"train-0755","split":"train","category":"unseen_combination","text":"Ines besöker inte Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-83","relevant_ids":[]}
+{"qid":"train-0756","split":"train","category":"unseen_combination","text":"Frej ringer inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-84","relevant_ids":[]}
+{"qid":"train-0757","split":"train","category":"unseen_combination","text":"Hugo ringer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-85","relevant_ids":[]}
+{"qid":"train-0758","split":"train","category":"unseen_combination","text":"Dag hjälper Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-86","relevant_ids":[]}
+{"qid":"train-0759","split":"train","category":"unseen_combination","text":"Dag följer Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-87","relevant_ids":[]}
+{"qid":"train-0760","split":"train","category":"unseen_combination","text":"Frej hjälper Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-88","relevant_ids":[]}
+{"qid":"train-0761","split":"train","category":"unseen_combination","text":"Frej hjälper inte Jon.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-89","relevant_ids":[]}
+{"qid":"train-0762","split":"train","category":"unseen_combination","text":"Dag ser inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-90","relevant_ids":[]}
+{"qid":"train-0763","split":"train","category":"unseen_combination","text":"Bror hjälper Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-91","relevant_ids":[]}
+{"qid":"train-0764","split":"train","category":"unseen_combination","text":"Greta besöker Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-92","relevant_ids":[]}
+{"qid":"train-0765","split":"train","category":"unseen_combination","text":"Frej hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-93","relevant_ids":[]}
+{"qid":"train-0766","split":"train","category":"unseen_combination","text":"Ines följer Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-94","relevant_ids":[]}
+{"qid":"train-0767","split":"train","category":"unseen_combination","text":"Frej ringer inte Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-95","relevant_ids":[]}
+{"qid":"train-0768","split":"train","category":"unseen_combination","text":"Bror ringer inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-96","relevant_ids":[]}
+{"qid":"train-0769","split":"train","category":"unseen_combination","text":"Cora följer Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-97","relevant_ids":[]}
+{"qid":"train-0770","split":"train","category":"unseen_combination","text":"Kaj hjälper Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-98","relevant_ids":[]}
+{"qid":"train-0771","split":"train","category":"unseen_combination","text":"Ines kritiserar Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-99","relevant_ids":[]}
+{"qid":"train-0772","split":"train","category":"unseen_combination","text":"Dag hjälper inte Lova.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-100","relevant_ids":[]}
+{"qid":"train-0773","split":"train","category":"unseen_combination","text":"Lova kritiserar Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-101","relevant_ids":[]}
+{"qid":"train-0774","split":"train","category":"unseen_combination","text":"Alva hjälper inte Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-102","relevant_ids":[]}
+{"qid":"train-0775","split":"train","category":"unseen_combination","text":"Elin följer Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-103","relevant_ids":[]}
+{"qid":"train-0776","split":"train","category":"unseen_combination","text":"Elin ringer Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-104","relevant_ids":[]}
+{"qid":"train-0777","split":"train","category":"unseen_combination","text":"Bror hjälper Ines.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-105","relevant_ids":[]}
+{"qid":"train-0778","split":"train","category":"unseen_combination","text":"Alva ser Kaj.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-106","relevant_ids":[]}
+{"qid":"train-0779","split":"train","category":"unseen_combination","text":"Bror kritiserar inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-107","relevant_ids":[]}
+{"qid":"train-0780","split":"train","category":"unseen_combination","text":"Bror följer Elin.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-108","relevant_ids":[]}
+{"qid":"train-0781","split":"train","category":"unseen_combination","text":"Greta besöker inte Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-109","relevant_ids":[]}
+{"qid":"train-0782","split":"train","category":"unseen_combination","text":"Jon hjälper Greta.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-110","relevant_ids":[]}
+{"qid":"train-0783","split":"train","category":"unseen_combination","text":"Lova följer Hugo.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"syn-train-111","relevant_ids":[]}
+{"qid":"train-0784","split":"train","category":"unknown_word","text":"Zorro följer Frej.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f29","relevant_ids":[]}
+{"qid":"train-0785","split":"train","category":"unknown_word","text":"Cora besöker inte Yngvild.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f22","relevant_ids":[]}
+{"qid":"train-0786","split":"train","category":"unknown_word","text":"Zorro ringer Hugo.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f16","relevant_ids":[]}
+{"qid":"train-0787","split":"train","category":"unknown_word","text":"Zorro följer Jon.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0788","split":"train","category":"unknown_word","text":"Xerxa ser Lova.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f11","relevant_ids":[]}
+{"qid":"train-0789","split":"train","category":"unknown_word","text":"Xerxa besöker inte Greta.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0790","split":"train","category":"unknown_word","text":"Bror följer inte Zorro.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f24","relevant_ids":[]}
+{"qid":"train-0791","split":"train","category":"unknown_word","text":"Yngvild ser inte Greta.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"f00","relevant_ids":[]}
