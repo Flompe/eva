@@ -25,7 +25,7 @@ export function createBm25Arm(docs, lexicon, { k1 = 1.2, b = 0.75 } = {}) {
 
   return {
     name: "A_bm25",
-    description: "Ord-/lemmamatchning, BM25 (k1=1.2, b=0.75)",
+    description: "Ord-/lemmamatchning, BM25 (k1=1.2, b=0.75), normaliserad mot frågans självpoäng",
     storage: { postings: index.reduce((sum, d) => sum + d.tf.size, 0) },
     run(text) {
       const lemmas = lemmatize(text, lexicon);
@@ -33,15 +33,18 @@ export function createBm25Arm(docs, lexicon, { k1 = 1.2, b = 0.75 } = {}) {
       if (abstain) {
         return { abstain_reason: abstain, scores: [] };
       }
+      // Normaliseras mot frågans självpoäng så att en tröskel blir jämförbar mellan frågor.
+      const termScore = (lemma, f, length) => (idf(lemma) * f * (k1 + 1)) / (f + k1 * (1 - b + (b * length) / avgLength));
+      const self = lemmas.reduce((sum, lemma) => sum + termScore(lemma, 1, lemmas.length), 0);
       const scores = index.map((doc) => {
         let score = 0;
         for (const lemma of lemmas) {
           const f = doc.tf.get(lemma);
           if (f) {
-            score += (idf(lemma) * f * (k1 + 1)) / (f + k1 * (1 - b + (b * doc.length) / avgLength));
+            score += termScore(lemma, f, doc.length);
           }
         }
-        return { id: doc.id, score };
+        return { id: doc.id, score: self > 0 ? score / self : 0 };
       });
       return { abstain_reason: null, scores };
     },

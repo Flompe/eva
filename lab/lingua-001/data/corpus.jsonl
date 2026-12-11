@@ -1,0 +1,322 @@
+{"id":"f00-s0","family_id":"f00","source_id":"src-f00","span":[0,23],"text":"Hugo besöker inte Bror.","split":"train"}
+{"id":"f00-s1","family_id":"f00","source_id":"src-f00","span":[24,44],"text":"Ines ser inte Greta.","split":"train"}
+{"id":"f00-s2","family_id":"f00","source_id":"src-f00","span":[45,60],"text":"Greta ser Ines.","split":"train"}
+{"id":"f00-s3","family_id":"f00","source_id":"src-f00","span":[61,82],"text":"Elin kritiserar Frej.","split":"train"}
+{"id":"f00-s4","family_id":"f00","source_id":"src-f00","span":[83,100],"text":"Lova ringer Alva.","split":"train"}
+{"id":"f00-s5","family_id":"f00","source_id":"src-f00","span":[101,116],"text":"Greta ser Bror.","split":"train"}
+{"id":"f00-s6","family_id":"f00","source_id":"src-f00","span":[117,137],"text":"Bror kritiserar Kaj.","split":"train"}
+{"id":"f00-s7","family_id":"f00","source_id":"src-f00","span":[138,158],"text":"Kaj kritiserar Bror.","split":"train"}
+{"id":"f01-s0","family_id":"f01","source_id":"src-f01","span":[0,16],"text":"Jon följer Cora.","split":"test"}
+{"id":"f01-s1","family_id":"f01","source_id":"src-f01","span":[17,34],"text":"Frej följer Elin.","split":"test"}
+{"id":"f01-s2","family_id":"f01","source_id":"src-f01","span":[35,52],"text":"Jon ringer Greta.","split":"test"}
+{"id":"f01-s3","family_id":"f01","source_id":"src-f01","span":[53,74],"text":"Elin kritiserar Bror.","split":"test"}
+{"id":"f01-s4","family_id":"f01","source_id":"src-f01","span":[75,96],"text":"Bror kritiserar Elin.","split":"test"}
+{"id":"f01-s5","family_id":"f01","source_id":"src-f01","span":[97,114],"text":"Alva hjälper Dag.","split":"test"}
+{"id":"f01-s6","family_id":"f01","source_id":"src-f01","span":[115,135],"text":"Alva kritiserar Dag.","split":"test"}
+{"id":"f01-s7","family_id":"f01","source_id":"src-f01","span":[136,159],"text":"Greta följer inte Cora.","split":"test"}
+{"id":"f02-s0","family_id":"f02","source_id":"src-f02","span":[0,17],"text":"Hugo följer Elin.","split":"train"}
+{"id":"f02-s1","family_id":"f02","source_id":"src-f02","span":[18,36],"text":"Elin besöker Bror.","split":"train"}
+{"id":"f02-s2","family_id":"f02","source_id":"src-f02","span":[37,51],"text":"Frej ser Alva.","split":"train"}
+{"id":"f02-s3","family_id":"f02","source_id":"src-f02","span":[52,71],"text":"Alva ser inte Frej.","split":"train"}
+{"id":"f02-s4","family_id":"f02","source_id":"src-f02","span":[72,95],"text":"Hugo hjälper inte Bror.","split":"train"}
+{"id":"f02-s5","family_id":"f02","source_id":"src-f02","span":[96,114],"text":"Bror hjälper Hugo.","split":"train"}
+{"id":"f02-s6","family_id":"f02","source_id":"src-f02","span":[115,135],"text":"Ines kritiserar Jon.","split":"train"}
+{"id":"f02-s7","family_id":"f02","source_id":"src-f02","span":[136,153],"text":"Elin följer Cora.","split":"train"}
+{"id":"f03-s0","family_id":"f03","source_id":"src-f03","span":[0,18],"text":"Bror hjälper Lova.","split":"train"}
+{"id":"f03-s1","family_id":"f03","source_id":"src-f03","span":[19,35],"text":"Dag ringer Lova.","split":"train"}
+{"id":"f03-s2","family_id":"f03","source_id":"src-f03","span":[36,59],"text":"Elin hjälper inte Cora.","split":"train"}
+{"id":"f03-s3","family_id":"f03","source_id":"src-f03","span":[60,81],"text":"Kaj följer inte Alva.","split":"train"}
+{"id":"f03-s4","family_id":"f03","source_id":"src-f03","span":[82,98],"text":"Alva följer Kaj.","split":"train"}
+{"id":"f03-s5","family_id":"f03","source_id":"src-f03","span":[99,117],"text":"Bror besöker Elin.","split":"train"}
+{"id":"f03-s6","family_id":"f03","source_id":"src-f03","span":[118,135],"text":"Cora följer Alva.","split":"train"}
+{"id":"f03-s7","family_id":"f03","source_id":"src-f03","span":[136,152],"text":"Hugo ringer Kaj.","split":"train"}
+{"id":"f04-s0","family_id":"f04","source_id":"src-f04","span":[0,19],"text":"Greta ser inte Dag.","split":"test"}
+{"id":"f04-s1","family_id":"f04","source_id":"src-f04","span":[20,41],"text":"Alva ringer inte Kaj.","split":"test"}
+{"id":"f04-s2","family_id":"f04","source_id":"src-f04","span":[42,58],"text":"Kaj ringer Alva.","split":"test"}
+{"id":"f04-s3","family_id":"f04","source_id":"src-f04","span":[59,81],"text":"Greta kritiserar Lova.","split":"test"}
+{"id":"f04-s4","family_id":"f04","source_id":"src-f04","span":[82,104],"text":"Lova kritiserar Greta.","split":"test"}
+{"id":"f04-s5","family_id":"f04","source_id":"src-f04","span":[105,126],"text":"Elin kritiserar Hugo.","split":"test"}
+{"id":"f04-s6","family_id":"f04","source_id":"src-f04","span":[127,145],"text":"Bror besöker Lova.","split":"test"}
+{"id":"f04-s7","family_id":"f04","source_id":"src-f04","span":[146,165],"text":"Elin ser inte Cora.","split":"test"}
+{"id":"f05-s0","family_id":"f05","source_id":"src-f05","span":[0,14],"text":"Bror ser Hugo.","split":"train"}
+{"id":"f05-s1","family_id":"f05","source_id":"src-f05","span":[15,33],"text":"Bror besöker Ines.","split":"train"}
+{"id":"f05-s2","family_id":"f05","source_id":"src-f05","span":[34,51],"text":"Jon hjälper Alva.","split":"train"}
+{"id":"f05-s3","family_id":"f05","source_id":"src-f05","span":[52,74],"text":"Frej hjälper inte Kaj.","split":"train"}
+{"id":"f05-s4","family_id":"f05","source_id":"src-f05","span":[75,96],"text":"Lova ringer inte Dag.","split":"train"}
+{"id":"f05-s5","family_id":"f05","source_id":"src-f05","span":[97,119],"text":"Ines följer inte Alva.","split":"train"}
+{"id":"f05-s6","family_id":"f05","source_id":"src-f05","span":[120,138],"text":"Lova besöker Ines.","split":"train"}
+{"id":"f05-s7","family_id":"f05","source_id":"src-f05","span":[139,162],"text":"Ines besöker inte Lova.","split":"train"}
+{"id":"f06-s0","family_id":"f06","source_id":"src-f06","span":[0,17],"text":"Cora ringer Frej.","split":"train"}
+{"id":"f06-s1","family_id":"f06","source_id":"src-f06","span":[18,35],"text":"Jon besöker Ines.","split":"train"}
+{"id":"f06-s2","family_id":"f06","source_id":"src-f06","span":[36,53],"text":"Lova besöker Kaj.","split":"train"}
+{"id":"f06-s3","family_id":"f06","source_id":"src-f06","span":[54,71],"text":"Greta följer Kaj.","split":"train"}
+{"id":"f06-s4","family_id":"f06","source_id":"src-f06","span":[72,89],"text":"Kaj följer Greta.","split":"train"}
+{"id":"f06-s5","family_id":"f06","source_id":"src-f06","span":[90,111],"text":"Elin ringer inte Dag.","split":"train"}
+{"id":"f06-s6","family_id":"f06","source_id":"src-f06","span":[112,135],"text":"Hugo besöker inte Lova.","split":"train"}
+{"id":"f06-s7","family_id":"f06","source_id":"src-f06","span":[136,153],"text":"Elin hjälper Jon.","split":"train"}
+{"id":"f07-s0","family_id":"f07","source_id":"src-f07","span":[0,16],"text":"Lova följer Kaj.","split":"train"}
+{"id":"f07-s1","family_id":"f07","source_id":"src-f07","span":[17,35],"text":"Ines besöker Frej.","split":"train"}
+{"id":"f07-s2","family_id":"f07","source_id":"src-f07","span":[36,54],"text":"Frej besöker Ines.","split":"train"}
+{"id":"f07-s3","family_id":"f07","source_id":"src-f07","span":[55,68],"text":"Elin ser Kaj.","split":"train"}
+{"id":"f07-s4","family_id":"f07","source_id":"src-f07","span":[69,82],"text":"Kaj ser Elin.","split":"train"}
+{"id":"f07-s5","family_id":"f07","source_id":"src-f07","span":[83,100],"text":"Jon hjälper Lova.","split":"train"}
+{"id":"f07-s6","family_id":"f07","source_id":"src-f07","span":[101,118],"text":"Elin ringer Lova.","split":"train"}
+{"id":"f07-s7","family_id":"f07","source_id":"src-f07","span":[119,133],"text":"Hugo ser Cora.","split":"train"}
+{"id":"f08-s0","family_id":"f08","source_id":"src-f08","span":[0,14],"text":"Jon ser Greta.","split":"train"}
+{"id":"f08-s1","family_id":"f08","source_id":"src-f08","span":[15,29],"text":"Greta ser Jon.","split":"train"}
+{"id":"f08-s2","family_id":"f08","source_id":"src-f08","span":[30,47],"text":"Bror följer Ines.","split":"train"}
+{"id":"f08-s3","family_id":"f08","source_id":"src-f08","span":[48,66],"text":"Hugo hjälper Alva.","split":"train"}
+{"id":"f08-s4","family_id":"f08","source_id":"src-f08","span":[67,83],"text":"Frej ringer Jon.","split":"train"}
+{"id":"f08-s5","family_id":"f08","source_id":"src-f08","span":[84,96],"text":"Dag ser Jon.","split":"train"}
+{"id":"f08-s6","family_id":"f08","source_id":"src-f08","span":[97,118],"text":"Kaj hjälper inte Dag.","split":"train"}
+{"id":"f08-s7","family_id":"f08","source_id":"src-f08","span":[119,142],"text":"Cora besöker inte Ines.","split":"train"}
+{"id":"f09-s0","family_id":"f09","source_id":"src-f09","span":[0,17],"text":"Alva följer Hugo.","split":"validation"}
+{"id":"f09-s1","family_id":"f09","source_id":"src-f09","span":[18,40],"text":"Hugo följer inte Alva.","split":"validation"}
+{"id":"f09-s2","family_id":"f09","source_id":"src-f09","span":[41,59],"text":"Ines följer Greta.","split":"validation"}
+{"id":"f09-s3","family_id":"f09","source_id":"src-f09","span":[60,78],"text":"Greta följer Ines.","split":"validation"}
+{"id":"f09-s4","family_id":"f09","source_id":"src-f09","span":[79,102],"text":"Elin besöker inte Frej.","split":"validation"}
+{"id":"f09-s5","family_id":"f09","source_id":"src-f09","span":[103,120],"text":"Dag ringer Greta.","split":"validation"}
+{"id":"f09-s6","family_id":"f09","source_id":"src-f09","span":[121,138],"text":"Ines hjälper Dag.","split":"validation"}
+{"id":"f09-s7","family_id":"f09","source_id":"src-f09","span":[139,160],"text":"Lova kritiserar Alva.","split":"validation"}
+{"id":"f10-s0","family_id":"f10","source_id":"src-f10","span":[0,18],"text":"Greta besöker Jon.","split":"validation"}
+{"id":"f10-s1","family_id":"f10","source_id":"src-f10","span":[19,35],"text":"Dag ringer Alva.","split":"validation"}
+{"id":"f10-s2","family_id":"f10","source_id":"src-f10","span":[36,52],"text":"Alva ringer Dag.","split":"validation"}
+{"id":"f10-s3","family_id":"f10","source_id":"src-f10","span":[53,74],"text":"Lova kritiserar Hugo.","split":"validation"}
+{"id":"f10-s4","family_id":"f10","source_id":"src-f10","span":[75,93],"text":"Ines hjälper Bror.","split":"validation"}
+{"id":"f10-s5","family_id":"f10","source_id":"src-f10","span":[94,111],"text":"Jon hjälper Cora.","split":"validation"}
+{"id":"f10-s6","family_id":"f10","source_id":"src-f10","span":[112,134],"text":"Hugo besöker inte Dag.","split":"validation"}
+{"id":"f10-s7","family_id":"f10","source_id":"src-f10","span":[135,149],"text":"Cora ser Frej.","split":"validation"}
+{"id":"f11-s0","family_id":"f11","source_id":"src-f11","span":[0,18],"text":"Bror besöker Hugo.","split":"train"}
+{"id":"f11-s1","family_id":"f11","source_id":"src-f11","span":[19,45],"text":"Greta kritiserar inte Dag.","split":"train"}
+{"id":"f11-s2","family_id":"f11","source_id":"src-f11","span":[46,68],"text":"Kaj besöker inte Alva.","split":"train"}
+{"id":"f11-s3","family_id":"f11","source_id":"src-f11","span":[69,81],"text":"Dag ser Kaj.","split":"train"}
+{"id":"f11-s4","family_id":"f11","source_id":"src-f11","span":[82,99],"text":"Lova följer Bror.","split":"train"}
+{"id":"f11-s5","family_id":"f11","source_id":"src-f11","span":[100,116],"text":"Alva följer Jon.","split":"train"}
+{"id":"f11-s6","family_id":"f11","source_id":"src-f11","span":[117,130],"text":"Jon ser Lova.","split":"train"}
+{"id":"f11-s7","family_id":"f11","source_id":"src-f11","span":[131,147],"text":"Jon ringer Hugo.","split":"train"}
+{"id":"f12-s0","family_id":"f12","source_id":"src-f12","span":[0,17],"text":"Hugo följer Frej.","split":"test"}
+{"id":"f12-s1","family_id":"f12","source_id":"src-f12","span":[18,40],"text":"Greta kritiserar Cora.","split":"test"}
+{"id":"f12-s2","family_id":"f12","source_id":"src-f12","span":[41,65],"text":"Greta hjälper inte Ines.","split":"test"}
+{"id":"f12-s3","family_id":"f12","source_id":"src-f12","span":[66,85],"text":"Ines ser inte Lova.","split":"test"}
+{"id":"f12-s4","family_id":"f12","source_id":"src-f12","span":[86,100],"text":"Lova ser Ines.","split":"test"}
+{"id":"f12-s5","family_id":"f12","source_id":"src-f12","span":[101,117],"text":"Kaj följer Ines.","split":"test"}
+{"id":"f12-s6","family_id":"f12","source_id":"src-f12","span":[118,137],"text":"Frej ser inte Elin.","split":"test"}
+{"id":"f12-s7","family_id":"f12","source_id":"src-f12","span":[138,155],"text":"Dag besöker Alva.","split":"test"}
+{"id":"f13-s0","family_id":"f13","source_id":"src-f13","span":[0,18],"text":"Greta hjälper Dag.","split":"train"}
+{"id":"f13-s1","family_id":"f13","source_id":"src-f13","span":[19,35],"text":"Bror följer Kaj.","split":"train"}
+{"id":"f13-s2","family_id":"f13","source_id":"src-f13","span":[36,61],"text":"Jon kritiserar inte Hugo.","split":"train"}
+{"id":"f13-s3","family_id":"f13","source_id":"src-f13","span":[62,81],"text":"Greta besöker Frej.","split":"train"}
+{"id":"f13-s4","family_id":"f13","source_id":"src-f13","span":[82,99],"text":"Alva hjälper Jon.","split":"train"}
+{"id":"f13-s5","family_id":"f13","source_id":"src-f13","span":[100,121],"text":"Jon ringer inte Cora.","split":"train"}
+{"id":"f13-s6","family_id":"f13","source_id":"src-f13","span":[122,140],"text":"Alva hjälper Lova.","split":"train"}
+{"id":"f13-s7","family_id":"f13","source_id":"src-f13","span":[141,167],"text":"Alva kritiserar inte Elin.","split":"train"}
+{"id":"f14-s0","family_id":"f14","source_id":"src-f14","span":[0,14],"text":"Bror ser Frej.","split":"validation"}
+{"id":"f14-s1","family_id":"f14","source_id":"src-f14","span":[15,29],"text":"Frej ser Bror.","split":"validation"}
+{"id":"f14-s2","family_id":"f14","source_id":"src-f14","span":[30,47],"text":"Elin följer Ines.","split":"validation"}
+{"id":"f14-s3","family_id":"f14","source_id":"src-f14","span":[48,74],"text":"Frej kritiserar inte Hugo.","split":"validation"}
+{"id":"f14-s4","family_id":"f14","source_id":"src-f14","span":[75,96],"text":"Alva kritiserar Frej.","split":"validation"}
+{"id":"f14-s5","family_id":"f14","source_id":"src-f14","span":[97,113],"text":"Dag följer Frej.","split":"validation"}
+{"id":"f14-s6","family_id":"f14","source_id":"src-f14","span":[114,130],"text":"Frej följer Dag.","split":"validation"}
+{"id":"f14-s7","family_id":"f14","source_id":"src-f14","span":[131,148],"text":"Frej följer Cora.","split":"validation"}
+{"id":"f15-s0","family_id":"f15","source_id":"src-f15","span":[0,14],"text":"Greta ser Kaj.","split":"train"}
+{"id":"f15-s1","family_id":"f15","source_id":"src-f15","span":[15,31],"text":"Jon följer Lova.","split":"train"}
+{"id":"f15-s2","family_id":"f15","source_id":"src-f15","span":[32,48],"text":"Lova följer Jon.","split":"train"}
+{"id":"f15-s3","family_id":"f15","source_id":"src-f15","span":[49,72],"text":"Alva hjälper inte Cora.","split":"train"}
+{"id":"f15-s4","family_id":"f15","source_id":"src-f15","span":[73,91],"text":"Lova besöker Frej.","split":"train"}
+{"id":"f15-s5","family_id":"f15","source_id":"src-f15","span":[92,110],"text":"Dag ser inte Frej.","split":"train"}
+{"id":"f15-s6","family_id":"f15","source_id":"src-f15","span":[111,128],"text":"Alva ringer Cora.","split":"train"}
+{"id":"f15-s7","family_id":"f15","source_id":"src-f15","span":[129,146],"text":"Cora ringer Alva.","split":"train"}
+{"id":"f16-s0","family_id":"f16","source_id":"src-f16","span":[0,21],"text":"Hugo kritiserar Cora.","split":"train"}
+{"id":"f16-s1","family_id":"f16","source_id":"src-f16","span":[22,39],"text":"Cora ringer Hugo.","split":"train"}
+{"id":"f16-s2","family_id":"f16","source_id":"src-f16","span":[40,56],"text":"Dag ringer Elin.","split":"train"}
+{"id":"f16-s3","family_id":"f16","source_id":"src-f16","span":[57,74],"text":"Elin besöker Kaj.","split":"train"}
+{"id":"f16-s4","family_id":"f16","source_id":"src-f16","span":[75,97],"text":"Kaj besöker inte Elin.","split":"train"}
+{"id":"f16-s5","family_id":"f16","source_id":"src-f16","span":[98,115],"text":"Kaj besöker Bror.","split":"train"}
+{"id":"f16-s6","family_id":"f16","source_id":"src-f16","span":[116,139],"text":"Greta ringer inte Elin.","split":"train"}
+{"id":"f16-s7","family_id":"f16","source_id":"src-f16","span":[140,164],"text":"Ines besöker inte Greta.","split":"train"}
+{"id":"f17-s0","family_id":"f17","source_id":"src-f17","span":[0,13],"text":"Dag ser Elin.","split":"train"}
+{"id":"f17-s1","family_id":"f17","source_id":"src-f17","span":[14,27],"text":"Elin ser Dag.","split":"train"}
+{"id":"f17-s2","family_id":"f17","source_id":"src-f17","span":[28,46],"text":"Greta ringer Bror.","split":"train"}
+{"id":"f17-s3","family_id":"f17","source_id":"src-f17","span":[47,65],"text":"Bror ringer Greta.","split":"train"}
+{"id":"f17-s4","family_id":"f17","source_id":"src-f17","span":[66,91],"text":"Jon kritiserar inte Alva.","split":"train"}
+{"id":"f17-s5","family_id":"f17","source_id":"src-f17","span":[92,117],"text":"Alva kritiserar inte Jon.","split":"train"}
+{"id":"f17-s6","family_id":"f17","source_id":"src-f17","span":[118,131],"text":"Dag ser Alva.","split":"train"}
+{"id":"f17-s7","family_id":"f17","source_id":"src-f17","span":[132,151],"text":"Lova ser inte Hugo.","split":"train"}
+{"id":"f18-s0","family_id":"f18","source_id":"src-f18","span":[0,22],"text":"Jon följer inte Greta.","split":"train"}
+{"id":"f18-s1","family_id":"f18","source_id":"src-f18","span":[23,40],"text":"Greta följer Jon.","split":"train"}
+{"id":"f18-s2","family_id":"f18","source_id":"src-f18","span":[41,58],"text":"Bror följer Frej.","split":"train"}
+{"id":"f18-s3","family_id":"f18","source_id":"src-f18","span":[59,84],"text":"Elin kritiserar inte Dag.","split":"train"}
+{"id":"f18-s4","family_id":"f18","source_id":"src-f18","span":[85,106],"text":"Bror kritiserar Hugo.","split":"train"}
+{"id":"f18-s5","family_id":"f18","source_id":"src-f18","span":[107,128],"text":"Hugo kritiserar Bror.","split":"train"}
+{"id":"f18-s6","family_id":"f18","source_id":"src-f18","span":[129,143],"text":"Frej ser Hugo.","split":"train"}
+{"id":"f18-s7","family_id":"f18","source_id":"src-f18","span":[144,158],"text":"Hugo ser Frej.","split":"train"}
+{"id":"f19-s0","family_id":"f19","source_id":"src-f19","span":[0,18],"text":"Jon besöker Greta.","split":"train"}
+{"id":"f19-s1","family_id":"f19","source_id":"src-f19","span":[19,37],"text":"Bror besöker Frej.","split":"train"}
+{"id":"f19-s2","family_id":"f19","source_id":"src-f19","span":[38,61],"text":"Frej besöker inte Bror.","split":"train"}
+{"id":"f19-s3","family_id":"f19","source_id":"src-f19","span":[62,83],"text":"Kaj följer inte Hugo.","split":"train"}
+{"id":"f19-s4","family_id":"f19","source_id":"src-f19","span":[84,101],"text":"Lova ringer Bror.","split":"train"}
+{"id":"f19-s5","family_id":"f19","source_id":"src-f19","span":[102,126],"text":"Cora besöker inte Greta.","split":"train"}
+{"id":"f19-s6","family_id":"f19","source_id":"src-f19","span":[127,150],"text":"Hugo följer inte Greta.","split":"train"}
+{"id":"f19-s7","family_id":"f19","source_id":"src-f19","span":[151,169],"text":"Greta följer Hugo.","split":"train"}
+{"id":"f20-s0","family_id":"f20","source_id":"src-f20","span":[0,22],"text":"Hugo hjälper inte Jon.","split":"test"}
+{"id":"f20-s1","family_id":"f20","source_id":"src-f20","span":[23,45],"text":"Jon hjälper inte Hugo.","split":"test"}
+{"id":"f20-s2","family_id":"f20","source_id":"src-f20","span":[46,63],"text":"Ines ringer Frej.","split":"test"}
+{"id":"f20-s3","family_id":"f20","source_id":"src-f20","span":[64,81],"text":"Frej ringer Ines.","split":"test"}
+{"id":"f20-s4","family_id":"f20","source_id":"src-f20","span":[82,98],"text":"Kaj följer Bror.","split":"test"}
+{"id":"f20-s5","family_id":"f20","source_id":"src-f20","span":[99,116],"text":"Jon besöker Bror.","split":"test"}
+{"id":"f20-s6","family_id":"f20","source_id":"src-f20","span":[117,139],"text":"Frej besöker inte Jon.","split":"test"}
+{"id":"f20-s7","family_id":"f20","source_id":"src-f20","span":[140,153],"text":"Kaj ser Lova.","split":"test"}
+{"id":"f21-s0","family_id":"f21","source_id":"src-f21","span":[0,17],"text":"Cora ringer Elin.","split":"test"}
+{"id":"f21-s1","family_id":"f21","source_id":"src-f21","span":[18,33],"text":"Dag ringer Jon.","split":"test"}
+{"id":"f21-s2","family_id":"f21","source_id":"src-f21","span":[34,55],"text":"Frej följer inte Jon.","split":"test"}
+{"id":"f21-s3","family_id":"f21","source_id":"src-f21","span":[56,81],"text":"Dag kritiserar inte Ines.","split":"test"}
+{"id":"f21-s4","family_id":"f21","source_id":"src-f21","span":[82,100],"text":"Cora besöker Elin.","split":"test"}
+{"id":"f21-s5","family_id":"f21","source_id":"src-f21","span":[101,116],"text":"Frej ser Greta.","split":"test"}
+{"id":"f21-s6","family_id":"f21","source_id":"src-f21","span":[117,132],"text":"Greta ser Frej.","split":"test"}
+{"id":"f21-s7","family_id":"f21","source_id":"src-f21","span":[133,150],"text":"Cora hjälper Jon.","split":"test"}
+{"id":"f22-s0","family_id":"f22","source_id":"src-f22","span":[0,23],"text":"Elin ringer inte Greta.","split":"train"}
+{"id":"f22-s1","family_id":"f22","source_id":"src-f22","span":[24,49],"text":"Kaj kritiserar inte Elin.","split":"train"}
+{"id":"f22-s2","family_id":"f22","source_id":"src-f22","span":[50,73],"text":"Cora besöker inte Lova.","split":"train"}
+{"id":"f22-s3","family_id":"f22","source_id":"src-f22","span":[74,92],"text":"Lova besöker Cora.","split":"train"}
+{"id":"f22-s4","family_id":"f22","source_id":"src-f22","span":[93,109],"text":"Bror ringer Jon.","split":"train"}
+{"id":"f22-s5","family_id":"f22","source_id":"src-f22","span":[110,126],"text":"Jon ringer Bror.","split":"train"}
+{"id":"f22-s6","family_id":"f22","source_id":"src-f22","span":[127,149],"text":"Jon hjälper inte Bror.","split":"train"}
+{"id":"f22-s7","family_id":"f22","source_id":"src-f22","span":[150,167],"text":"Bror hjälper Jon.","split":"train"}
+{"id":"f23-s0","family_id":"f23","source_id":"src-f23","span":[0,21],"text":"Cora kritiserar Elin.","split":"train"}
+{"id":"f23-s1","family_id":"f23","source_id":"src-f23","span":[22,40],"text":"Alva ser inte Jon.","split":"train"}
+{"id":"f23-s2","family_id":"f23","source_id":"src-f23","span":[41,55],"text":"Kaj ser Greta.","split":"train"}
+{"id":"f23-s3","family_id":"f23","source_id":"src-f23","span":[56,74],"text":"Ines besöker Cora.","split":"train"}
+{"id":"f23-s4","family_id":"f23","source_id":"src-f23","span":[75,92],"text":"Frej ringer Bror.","split":"train"}
+{"id":"f23-s5","family_id":"f23","source_id":"src-f23","span":[93,115],"text":"Bror ringer inte Frej.","split":"train"}
+{"id":"f23-s6","family_id":"f23","source_id":"src-f23","span":[116,132],"text":"Dag ringer Ines.","split":"train"}
+{"id":"f23-s7","family_id":"f23","source_id":"src-f23","span":[133,146],"text":"Hugo ser Kaj.","split":"train"}
+{"id":"f24-s0","family_id":"f24","source_id":"src-f24","span":[0,19],"text":"Hugo besöker Greta.","split":"train"}
+{"id":"f24-s1","family_id":"f24","source_id":"src-f24","span":[20,36],"text":"Cora ringer Jon.","split":"train"}
+{"id":"f24-s2","family_id":"f24","source_id":"src-f24","span":[37,55],"text":"Greta ringer Alva.","split":"train"}
+{"id":"f24-s3","family_id":"f24","source_id":"src-f24","span":[56,83],"text":"Greta kritiserar inte Hugo.","split":"train"}
+{"id":"f24-s4","family_id":"f24","source_id":"src-f24","span":[84,108],"text":"Bror besöker inte Greta.","split":"train"}
+{"id":"f24-s5","family_id":"f24","source_id":"src-f24","span":[109,126],"text":"Frej besöker Dag.","split":"train"}
+{"id":"f24-s6","family_id":"f24","source_id":"src-f24","span":[127,144],"text":"Dag besöker Frej.","split":"train"}
+{"id":"f24-s7","family_id":"f24","source_id":"src-f24","span":[145,168],"text":"Bror följer inte Greta.","split":"train"}
+{"id":"f25-s0","family_id":"f25","source_id":"src-f25","span":[0,17],"text":"Alva ringer Elin.","split":"train"}
+{"id":"f25-s1","family_id":"f25","source_id":"src-f25","span":[18,35],"text":"Cora följer Bror.","split":"train"}
+{"id":"f25-s2","family_id":"f25","source_id":"src-f25","span":[36,52],"text":"Kaj följer Frej.","split":"train"}
+{"id":"f25-s3","family_id":"f25","source_id":"src-f25","span":[53,71],"text":"Frej besöker Lova.","split":"train"}
+{"id":"f25-s4","family_id":"f25","source_id":"src-f25","span":[72,88],"text":"Cora följer Kaj.","split":"train"}
+{"id":"f25-s5","family_id":"f25","source_id":"src-f25","span":[89,104],"text":"Dag följer Kaj.","split":"train"}
+{"id":"f25-s6","family_id":"f25","source_id":"src-f25","span":[105,122],"text":"Hugo besöker Jon.","split":"train"}
+{"id":"f25-s7","family_id":"f25","source_id":"src-f25","span":[123,140],"text":"Jon besöker Hugo.","split":"train"}
+{"id":"f26-s0","family_id":"f26","source_id":"src-f26","span":[0,16],"text":"Elin följer Jon.","split":"train"}
+{"id":"f26-s1","family_id":"f26","source_id":"src-f26","span":[17,40],"text":"Lova besöker inte Alva.","split":"train"}
+{"id":"f26-s2","family_id":"f26","source_id":"src-f26","span":[41,58],"text":"Hugo följer Bror.","split":"train"}
+{"id":"f26-s3","family_id":"f26","source_id":"src-f26","span":[59,77],"text":"Greta följer Elin.","split":"train"}
+{"id":"f26-s4","family_id":"f26","source_id":"src-f26","span":[78,94],"text":"Hugo ringer Dag.","split":"train"}
+{"id":"f26-s5","family_id":"f26","source_id":"src-f26","span":[95,116],"text":"Greta kritiserar Jon.","split":"train"}
+{"id":"f26-s6","family_id":"f26","source_id":"src-f26","span":[117,139],"text":"Frej ringer inte Hugo.","split":"train"}
+{"id":"f26-s7","family_id":"f26","source_id":"src-f26","span":[140,157],"text":"Hugo ringer Frej.","split":"train"}
+{"id":"f27-s0","family_id":"f27","source_id":"src-f27","span":[0,14],"text":"Hugo ser Bror.","split":"train"}
+{"id":"f27-s1","family_id":"f27","source_id":"src-f27","span":[15,32],"text":"Dag hjälper Alva.","split":"train"}
+{"id":"f27-s2","family_id":"f27","source_id":"src-f27","span":[33,54],"text":"Hugo kritiserar Elin.","split":"train"}
+{"id":"f27-s3","family_id":"f27","source_id":"src-f27","span":[55,72],"text":"Ines besöker Dag.","split":"train"}
+{"id":"f27-s4","family_id":"f27","source_id":"src-f27","span":[73,92],"text":"Elin ser inte Frej.","split":"train"}
+{"id":"f27-s5","family_id":"f27","source_id":"src-f27","span":[93,116],"text":"Greta ringer inte Frej.","split":"train"}
+{"id":"f27-s6","family_id":"f27","source_id":"src-f27","span":[117,140],"text":"Frej ringer inte Greta.","split":"train"}
+{"id":"f27-s7","family_id":"f27","source_id":"src-f27","span":[141,160],"text":"Greta besöker Bror.","split":"train"}
+{"id":"f28-s0","family_id":"f28","source_id":"src-f28","span":[0,17],"text":"Lova följer Frej.","split":"train"}
+{"id":"f28-s1","family_id":"f28","source_id":"src-f28","span":[18,33],"text":"Lova ser Greta.","split":"train"}
+{"id":"f28-s2","family_id":"f28","source_id":"src-f28","span":[34,51],"text":"Elin besöker Jon.","split":"train"}
+{"id":"f28-s3","family_id":"f28","source_id":"src-f28","span":[52,69],"text":"Hugo hjälper Dag.","split":"train"}
+{"id":"f28-s4","family_id":"f28","source_id":"src-f28","span":[70,91],"text":"Elin kritiserar Cora.","split":"train"}
+{"id":"f28-s5","family_id":"f28","source_id":"src-f28","span":[92,110],"text":"Ines hjälper Cora.","split":"train"}
+{"id":"f28-s6","family_id":"f28","source_id":"src-f28","span":[111,128],"text":"Bror hjälper Dag.","split":"train"}
+{"id":"f28-s7","family_id":"f28","source_id":"src-f28","span":[129,151],"text":"Dag hjälper inte Bror.","split":"train"}
+{"id":"f29-s0","family_id":"f29","source_id":"src-f29","span":[0,17],"text":"Ines följer Frej.","split":"train"}
+{"id":"f29-s1","family_id":"f29","source_id":"src-f29","span":[18,35],"text":"Frej följer Ines.","split":"train"}
+{"id":"f29-s2","family_id":"f29","source_id":"src-f29","span":[36,52],"text":"Dag ringer Frej.","split":"train"}
+{"id":"f29-s3","family_id":"f29","source_id":"src-f29","span":[53,73],"text":"Kaj ringer inte Dag.","split":"train"}
+{"id":"f29-s4","family_id":"f29","source_id":"src-f29","span":[74,89],"text":"Dag ringer Kaj.","split":"train"}
+{"id":"f29-s5","family_id":"f29","source_id":"src-f29","span":[90,113],"text":"Bror besöker inte Cora.","split":"train"}
+{"id":"f29-s6","family_id":"f29","source_id":"src-f29","span":[114,132],"text":"Cora besöker Bror.","split":"train"}
+{"id":"f29-s7","family_id":"f29","source_id":"src-f29","span":[133,151],"text":"Elin hjälper Alva.","split":"train"}
+{"id":"f30-s0","family_id":"f30","source_id":"src-f30","span":[0,23],"text":"Greta besöker inte Kaj.","split":"train"}
+{"id":"f30-s1","family_id":"f30","source_id":"src-f30","span":[24,47],"text":"Kaj besöker inte Greta.","split":"train"}
+{"id":"f30-s2","family_id":"f30","source_id":"src-f30","span":[48,70],"text":"Elin hjälper inte Dag.","split":"train"}
+{"id":"f30-s3","family_id":"f30","source_id":"src-f30","span":[71,88],"text":"Dag hjälper Elin.","split":"train"}
+{"id":"f30-s4","family_id":"f30","source_id":"src-f30","span":[89,106],"text":"Bror ringer Lova.","split":"train"}
+{"id":"f30-s5","family_id":"f30","source_id":"src-f30","span":[107,128],"text":"Lova följer inte Dag.","split":"train"}
+{"id":"f30-s6","family_id":"f30","source_id":"src-f30","span":[129,147],"text":"Alva besöker Ines.","split":"train"}
+{"id":"f30-s7","family_id":"f30","source_id":"src-f30","span":[148,166],"text":"Alva besöker Frej.","split":"train"}
+{"id":"f31-s0","family_id":"f31","source_id":"src-f31","span":[0,18],"text":"Cora hjälper Hugo.","split":"train"}
+{"id":"f31-s1","family_id":"f31","source_id":"src-f31","span":[19,35],"text":"Jon ringer Alva.","split":"train"}
+{"id":"f31-s2","family_id":"f31","source_id":"src-f31","span":[36,57],"text":"Alva ringer inte Jon.","split":"train"}
+{"id":"f31-s3","family_id":"f31","source_id":"src-f31","span":[58,77],"text":"Lova ser inte Frej.","split":"train"}
+{"id":"f31-s4","family_id":"f31","source_id":"src-f31","span":[78,92],"text":"Elin ser Ines.","split":"train"}
+{"id":"f31-s5","family_id":"f31","source_id":"src-f31","span":[93,112],"text":"Ines ser inte Elin.","split":"train"}
+{"id":"f31-s6","family_id":"f31","source_id":"src-f31","span":[113,130],"text":"Alva ringer Ines.","split":"train"}
+{"id":"f31-s7","family_id":"f31","source_id":"src-f31","span":[131,153],"text":"Ines ringer inte Alva.","split":"train"}
+{"id":"f32-s0","family_id":"f32","source_id":"src-f32","span":[0,18],"text":"Ines besöker Hugo.","split":"train"}
+{"id":"f32-s1","family_id":"f32","source_id":"src-f32","span":[19,36],"text":"Ines ringer Hugo.","split":"train"}
+{"id":"f32-s2","family_id":"f32","source_id":"src-f32","span":[37,56],"text":"Cora ser inte Bror.","split":"train"}
+{"id":"f32-s3","family_id":"f32","source_id":"src-f32","span":[57,71],"text":"Hugo ser Ines.","split":"train"}
+{"id":"f32-s4","family_id":"f32","source_id":"src-f32","span":[72,93],"text":"Jon hjälper inte Kaj.","split":"train"}
+{"id":"f32-s5","family_id":"f32","source_id":"src-f32","span":[94,110],"text":"Kaj hjälper Jon.","split":"train"}
+{"id":"f32-s6","family_id":"f32","source_id":"src-f32","span":[111,132],"text":"Jon följer inte Hugo.","split":"train"}
+{"id":"f32-s7","family_id":"f32","source_id":"src-f32","span":[133,150],"text":"Kaj hjälper Bror.","split":"train"}
+{"id":"f33-s0","family_id":"f33","source_id":"src-f33","span":[0,17],"text":"Lova följer Cora.","split":"train"}
+{"id":"f33-s1","family_id":"f33","source_id":"src-f33","span":[18,35],"text":"Cora följer Lova.","split":"train"}
+{"id":"f33-s2","family_id":"f33","source_id":"src-f33","span":[36,53],"text":"Lova ringer Elin.","split":"train"}
+{"id":"f33-s3","family_id":"f33","source_id":"src-f33","span":[54,76],"text":"Dag besöker inte Elin.","split":"train"}
+{"id":"f33-s4","family_id":"f33","source_id":"src-f33","span":[77,94],"text":"Elin besöker Dag.","split":"train"}
+{"id":"f33-s5","family_id":"f33","source_id":"src-f33","span":[95,111],"text":"Hugo följer Dag.","split":"train"}
+{"id":"f33-s6","family_id":"f33","source_id":"src-f33","span":[112,128],"text":"Dag följer Hugo.","split":"train"}
+{"id":"f33-s7","family_id":"f33","source_id":"src-f33","span":[129,147],"text":"Lova ringer Greta.","split":"train"}
+{"id":"f34-s0","family_id":"f34","source_id":"src-f34","span":[0,19],"text":"Greta besöker Alva.","split":"validation"}
+{"id":"f34-s1","family_id":"f34","source_id":"src-f34","span":[20,38],"text":"Greta följer Alva.","split":"validation"}
+{"id":"f34-s2","family_id":"f34","source_id":"src-f34","span":[39,57],"text":"Alva följer Greta.","split":"validation"}
+{"id":"f34-s3","family_id":"f34","source_id":"src-f34","span":[58,75],"text":"Lova följer Elin.","split":"validation"}
+{"id":"f34-s4","family_id":"f34","source_id":"src-f34","span":[76,94],"text":"Lova ser inte Jon.","split":"validation"}
+{"id":"f34-s5","family_id":"f34","source_id":"src-f34","span":[95,120],"text":"Kaj kritiserar inte Hugo.","split":"validation"}
+{"id":"f34-s6","family_id":"f34","source_id":"src-f34","span":[121,138],"text":"Elin ringer Cora.","split":"validation"}
+{"id":"f34-s7","family_id":"f34","source_id":"src-f34","span":[139,156],"text":"Alva ringer Hugo.","split":"validation"}
+{"id":"f35-s0","family_id":"f35","source_id":"src-f35","span":[0,20],"text":"Dag kritiserar Elin.","split":"train"}
+{"id":"f35-s1","family_id":"f35","source_id":"src-f35","span":[21,43],"text":"Ines hjälper inte Kaj.","split":"train"}
+{"id":"f35-s2","family_id":"f35","source_id":"src-f35","span":[44,60],"text":"Dag följer Bror.","split":"train"}
+{"id":"f35-s3","family_id":"f35","source_id":"src-f35","span":[61,83],"text":"Greta kritiserar Ines.","split":"train"}
+{"id":"f35-s4","family_id":"f35","source_id":"src-f35","span":[84,101],"text":"Ines följer Bror.","split":"train"}
+{"id":"f35-s5","family_id":"f35","source_id":"src-f35","span":[102,119],"text":"Lova besöker Dag.","split":"train"}
+{"id":"f35-s6","family_id":"f35","source_id":"src-f35","span":[120,139],"text":"Bror ser inte Elin.","split":"train"}
+{"id":"f35-s7","family_id":"f35","source_id":"src-f35","span":[140,154],"text":"Frej ser Ines.","split":"train"}
+{"id":"f36-s0","family_id":"f36","source_id":"src-f36","span":[0,14],"text":"Bror ser Ines.","split":"test"}
+{"id":"f36-s1","family_id":"f36","source_id":"src-f36","span":[15,34],"text":"Ines ser inte Bror.","split":"test"}
+{"id":"f36-s2","family_id":"f36","source_id":"src-f36","span":[35,54],"text":"Kaj kritiserar Dag.","split":"test"}
+{"id":"f36-s3","family_id":"f36","source_id":"src-f36","span":[55,73],"text":"Kaj ser inte Cora.","split":"test"}
+{"id":"f36-s4","family_id":"f36","source_id":"src-f36","span":[74,94],"text":"Kaj kritiserar Ines.","split":"test"}
+{"id":"f36-s5","family_id":"f36","source_id":"src-f36","span":[95,115],"text":"Ines kritiserar Kaj.","split":"test"}
+{"id":"f36-s6","family_id":"f36","source_id":"src-f36","span":[116,136],"text":"Hugo kritiserar Jon.","split":"test"}
+{"id":"f36-s7","family_id":"f36","source_id":"src-f36","span":[137,154],"text":"Alva besöker Kaj.","split":"test"}
+{"id":"f37-s0","family_id":"f37","source_id":"src-f37","span":[0,20],"text":"Lova kritiserar Dag.","split":"validation"}
+{"id":"f37-s1","family_id":"f37","source_id":"src-f37","span":[21,44],"text":"Frej besöker inte Cora.","split":"validation"}
+{"id":"f37-s2","family_id":"f37","source_id":"src-f37","span":[45,70],"text":"Kaj kritiserar inte Cora.","split":"validation"}
+{"id":"f37-s3","family_id":"f37","source_id":"src-f37","span":[71,91],"text":"Cora kritiserar Kaj.","split":"validation"}
+{"id":"f37-s4","family_id":"f37","source_id":"src-f37","span":[92,105],"text":"Cora ser Jon.","split":"validation"}
+{"id":"f37-s5","family_id":"f37","source_id":"src-f37","span":[106,119],"text":"Jon ser Cora.","split":"validation"}
+{"id":"f37-s6","family_id":"f37","source_id":"src-f37","span":[120,141],"text":"Alva kritiserar Lova.","split":"validation"}
+{"id":"f37-s7","family_id":"f37","source_id":"src-f37","span":[142,164],"text":"Lova hjälper inte Kaj.","split":"validation"}
+{"id":"f38-s0","family_id":"f38","source_id":"src-f38","span":[0,18],"text":"Bror hjälper Frej.","split":"validation"}
+{"id":"f38-s1","family_id":"f38","source_id":"src-f38","span":[19,37],"text":"Greta hjälper Jon.","split":"validation"}
+{"id":"f38-s2","family_id":"f38","source_id":"src-f38","span":[38,60],"text":"Kaj hjälper inte Elin.","split":"validation"}
+{"id":"f38-s3","family_id":"f38","source_id":"src-f38","span":[61,86],"text":"Jon kritiserar inte Ines.","split":"validation"}
+{"id":"f38-s4","family_id":"f38","source_id":"src-f38","span":[87,110],"text":"Hugo hjälper inte Cora.","split":"validation"}
+{"id":"f38-s5","family_id":"f38","source_id":"src-f38","span":[111,125],"text":"Ines ser Frej.","split":"validation"}
+{"id":"f38-s6","family_id":"f38","source_id":"src-f38","span":[126,145],"text":"Cora hjälper Greta.","split":"validation"}
+{"id":"f38-s7","family_id":"f38","source_id":"src-f38","span":[146,170],"text":"Greta hjälper inte Cora.","split":"validation"}
+{"id":"f39-s0","family_id":"f39","source_id":"src-f39","span":[0,22],"text":"Greta kritiserar Bror.","split":"train"}
+{"id":"f39-s1","family_id":"f39","source_id":"src-f39","span":[23,39],"text":"Kaj ringer Hugo.","split":"train"}
+{"id":"f39-s2","family_id":"f39","source_id":"src-f39","span":[40,60],"text":"Bror ser inte Greta.","split":"train"}
+{"id":"f39-s3","family_id":"f39","source_id":"src-f39","span":[61,78],"text":"Bror besöker Jon.","split":"train"}
+{"id":"f39-s4","family_id":"f39","source_id":"src-f39","span":[79,101],"text":"Ines ringer inte Lova.","split":"train"}
+{"id":"f39-s5","family_id":"f39","source_id":"src-f39","span":[102,119],"text":"Frej hjälper Dag.","split":"train"}
+{"id":"f39-s6","family_id":"f39","source_id":"src-f39","span":[120,144],"text":"Greta hjälper inte Elin.","split":"train"}
+{"id":"f39-s7","family_id":"f39","source_id":"src-f39","span":[145,165],"text":"Kaj kritiserar Frej.","split":"train"}
+{"id":"fx-s0","family_id":"fx","source_id":"src-fx","span":[0,18],"text":"Alva hjälper Bror.","split":"fixtures"}
+{"id":"fx-s1","family_id":"fx","source_id":"src-fx","span":[19,37],"text":"Cora ser inte Dag.","split":"fixtures"}

@@ -1,0 +1,475 @@
+{
+  "package": "LINGUA-001",
+  "status": "DEV – olåst utvecklingskörning på valideringsdelen. Inte LR-01. Testdelen är orörd.",
+  "split": "validation",
+  "run_id": "df74e9bac37afa74",
+  "corpus_version": "C0-synthetic-v1",
+  "dataset_hash": "cd6bdd35dc6c026c076356207eadaeff7f5b89a1a9cd813b0841a5c84ca8aa67",
+  "split_hash": "0d64e27855c7aafea03c313805c7d4e354e4fbda5bb034663abdfee58839b47b",
+  "code_hash": "1c7d39beeaf454ffef5ddbc9c48c31ade726bf158ef0f28428d11efecfdbfd0f",
+  "arms": {
+    "A_bm25": {
+      "description": "Ord-/lemmamatchning, BM25 (k1=1.2, b=0.75), normaliserad mot frågans självpoäng",
+      "calibration": {
+        "threshold": 1,
+        "calibration_accuracy": 0.688776,
+        "n": 784
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 132,
+        "accuracy": 0.75,
+        "coverage": 0.954545,
+        "selective_accuracy": 0.738095,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 39,
+            "abstained": 0,
+            "accuracy": 0.8125
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 18,
+            "abstained": 0,
+            "accuracy": 0.375
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 19,
+            "abstained": 0,
+            "accuracy": 0.791667
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 0.818182,
+        "recall_at_1": 0.454545,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 5,
+        "total": 7,
+        "failed": [
+          "fixtures-0001 (NOT_SUPPORTED → SUPPORTED)",
+          "fixtures-0005 (NOT_SUPPORTED → SUPPORTED)"
+        ]
+      },
+      "storage": {
+        "postings": 1061
+      }
+    },
+    "B_idf_cosine": {
+      "description": "Gles cosinus, kontext ±2 med positionsmärkning, vikt IDF",
+      "calibration": {
+        "threshold": 1,
+        "calibration_accuracy": 0.688776,
+        "n": 784
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 132,
+        "accuracy": 0.75,
+        "coverage": 0.954545,
+        "selective_accuracy": 0.738095,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 39,
+            "abstained": 0,
+            "accuracy": 0.8125
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 18,
+            "abstained": 0,
+            "accuracy": 0.375
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 19,
+            "abstained": 0,
+            "accuracy": 0.791667
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 0.818182,
+        "recall_at_1": 0.454545,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 5,
+        "total": 7,
+        "failed": [
+          "fixtures-0001 (NOT_SUPPORTED → SUPPORTED)",
+          "fixtures-0005 (NOT_SUPPORTED → SUPPORTED)"
+        ]
+      },
+      "storage": {
+        "nonzero_entries": 678
+      }
+    },
+    "B_ppmi_cosine": {
+      "description": "Gles cosinus, kontext ±2 med positionsmärkning, vikt PPMI",
+      "calibration": {
+        "threshold": 1,
+        "calibration_accuracy": 0.688776,
+        "n": 784
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 132,
+        "accuracy": 0.75,
+        "coverage": 0.954545,
+        "selective_accuracy": 0.738095,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 39,
+            "abstained": 0,
+            "accuracy": 0.8125
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 18,
+            "abstained": 0,
+            "accuracy": 0.375
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 19,
+            "abstained": 0,
+            "accuracy": 0.791667
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 0.818182,
+        "recall_at_1": 0.454545,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 5,
+        "total": 7,
+        "failed": [
+          "fixtures-0001 (NOT_SUPPORTED → SUPPORTED)",
+          "fixtures-0005 (NOT_SUPPORTED → SUPPORTED)"
+        ]
+      },
+      "storage": {
+        "nonzero_entries": 535
+      }
+    },
+    "C_frekvens_hamming": {
+      "description": "Frekvensorganet: 1000-bitars signaturer (125 byte), Hamming-likhet 1 − dH",
+      "calibration": {
+        "threshold": 1,
+        "calibration_accuracy": 0.688776,
+        "n": 784
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 132,
+        "accuracy": 0.75,
+        "coverage": 0.954545,
+        "selective_accuracy": 0.738095,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 39,
+            "abstained": 0,
+            "accuracy": 0.8125
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 18,
+            "abstained": 0,
+            "accuracy": 0.375
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 19,
+            "abstained": 0,
+            "accuracy": 0.791667
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 0.818182,
+        "recall_at_1": 0.454545,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 5,
+        "total": 7,
+        "failed": [
+          "fixtures-0001 (NOT_SUPPORTED → SUPPORTED)",
+          "fixtures-0005 (NOT_SUPPORTED → SUPPORTED)"
+        ]
+      },
+      "storage": {
+        "signature_bytes": 42625
+      }
+    },
+    "E_sym_tankekontrakt": {
+      "description": "Rollparser (NAMN VERB [inte] NAMN) + exakt tripplookup med polaritet",
+      "calibration": {
+        "threshold": null,
+        "note": "symboliskt beslut, ingen tröskel"
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 176,
+        "accuracy": 1,
+        "coverage": 0.954545,
+        "selective_accuracy": 1,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 48,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 48,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 24,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 1,
+        "recall_at_1": 1,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 7,
+        "total": 7,
+        "failed": []
+      },
+      "storage": {
+        "triples": 322,
+        "corpus_parse_failures": 0
+      }
+    },
+    "E_vsa_rollbindning": {
+      "description": "XOR-rollbindning (agent/verb/patient/polaritet), 1000 bitar, majoritetsbunt",
+      "calibration": {
+        "threshold": 1,
+        "calibration_accuracy": 1,
+        "n": 784
+      },
+      "decisions": {
+        "n": 176,
+        "correct": 176,
+        "accuracy": 1,
+        "coverage": 0.954545,
+        "selective_accuracy": 1,
+        "by_category": {
+          "exact_pos": {
+            "n": 35,
+            "correct": 35,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "polarity_flip": {
+            "n": 48,
+            "correct": 48,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "role_swap": {
+            "n": 48,
+            "correct": 48,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "exact_neg": {
+            "n": 13,
+            "correct": 13,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unseen_combination": {
+            "n": 24,
+            "correct": 24,
+            "abstained": 0,
+            "accuracy": 1
+          },
+          "unknown_word": {
+            "n": 8,
+            "correct": 8,
+            "abstained": 8,
+            "accuracy": 1
+          }
+        }
+      },
+      "retrieval": {
+        "n": 66,
+        "mrr": 1,
+        "recall_at_1": 1,
+        "recall_at_5": 1
+      },
+      "critical_fixtures": {
+        "passed": 7,
+        "total": 7,
+        "failed": []
+      },
+      "storage": {
+        "signature_bytes": 40250,
+        "corpus_parse_failures": 0
+      }
+    }
+  },
+  "comparisons": {
+    "strongest_baseline_by_mrr": "A_bm25",
+    "mrr_E_sym_minus_baseline": {
+      "observed": 0.181818,
+      "ci95": [
+        0.133333,
+        0.212766
+      ],
+      "groups": 30,
+      "iterations": 2000
+    },
+    "accuracy_E_sym_minus_baseline": {
+      "observed": 0.25,
+      "ci95": [
+        0.18232,
+        0.314961
+      ],
+      "groups": 30,
+      "iterations": 2000
+    },
+    "accuracy_E_vsa_minus_baseline": {
+      "observed": 0.25,
+      "ci95": [
+        0.18232,
+        0.314961
+      ],
+      "groups": 30,
+      "iterations": 2000
+    }
+  },
+  "realization": {
+    "thoughts": 183,
+    "control_failures": []
+  },
+  "acceptance_preview": {
+    "note": "Ritningens arbetsförslag (s. 17). Inte beslutade trösklar; utvärderat på DEV-data.",
+    "mrr_delta_ge_0_03_with_ci_above_0": true,
+    "E_sym_all_critical_fixtures": true,
+    "E_sym_composition_accuracy_ge_0_95": true,
+    "not_covered": [
+      "synonymer utan överlapp",
+      "antonymer med liknande kontext",
+      "utanför domän",
+      "källa som motsäger stark association",
+      "tidsform (endast presens i C0)",
+      "arm D (hybrid) och F (n-gram/neural)"
+    ]
+  }
+}

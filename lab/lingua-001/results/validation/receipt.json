@@ -1,0 +1,41 @@
+{
+  "receipt_version": "lingua-001-receipt/1",
+  "run_id": "df74e9bac37afa74",
+  "work_order": null,
+  "started_at": "2026-12-11T23:46:30.188Z",
+  "finished_at": "2026-12-11T23:46:32.227Z",
+  "code_hash": "1c7d39beeaf454ffef5ddbc9c48c31ade726bf158ef0f28428d11efecfdbfd0f",
+  "dataset_hash": "cd6bdd35dc6c026c076356207eadaeff7f5b89a1a9cd813b0841a5c84ca8aa67",
+  "split_hash": "0d64e27855c7aafea03c313805c7d4e354e4fbda5bb034663abdfee58839b47b",
+  "seed": "LINGUA-001/C0/seed-1",
+  "runtime": {
+    "node": "v22.24.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "test_counts": {
+    "validation": 176,
+    "fixtures": 7,
+    "calibration_train": 792
+  },
+  "raw_outcomes": "raw.jsonl",
+  "failures": {
+    "A_bm25": 44,
+    "B_idf_cosine": 44,
+    "B_ppmi_cosine": 44,
+    "C_frekvens_hamming": 44,
+    "E_sym_tankekontrakt": 0,
+    "E_vsa_rollbindning": 0
+  },
+  "mean_latency_ms_per_query": {
+    "A_bm25": 0.043,
+    "B_idf_cosine": 0.758,
+    "B_ppmi_cosine": 0.707,
+    "C_frekvens_hamming": 0.093,
+    "E_sym_tankekontrakt": 0.116,
+    "E_vsa_rollbindning": 0.13
+  },
+  "peak_rss_bytes": 121212928,
+  "external_calls": 0,
+  "output_hash": "2c851efad967c139ce3c6ff7817946152080590f56153a227f3c18f50d58952e"
+}

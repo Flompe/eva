@@ -1,0 +1,7 @@
+{"qid":"fixtures-0000","split":"fixtures","category":"critical","text":"Alva hjälper Bror.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"fx","relevant_ids":["fx-s0"],"note":"exakt stöd"}
+{"qid":"fixtures-0001","split":"fixtures","category":"critical","text":"Bror hjälper Alva.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"fx","relevant_ids":[],"note":"rollbyte"}
+{"qid":"fixtures-0002","split":"fixtures","category":"critical","text":"Alva hjälper inte Bror.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"fx","relevant_ids":[],"note":"tillagd negation"}
+{"qid":"fixtures-0003","split":"fixtures","category":"critical","text":"Cora ser inte Dag.","gold":"SUPPORTED","accept":["SUPPORTED"],"group":"fx","relevant_ids":["fx-s1"],"note":"exakt negerat stöd"}
+{"qid":"fixtures-0004","split":"fixtures","category":"critical","text":"Cora ser Dag.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"fx","relevant_ids":[],"note":"borttappad negation"}
+{"qid":"fixtures-0005","split":"fixtures","category":"critical","text":"Dag ser inte Cora.","gold":"NOT_SUPPORTED","accept":["NOT_SUPPORTED"],"group":"fx","relevant_ids":[],"note":"rollbyte med negation"}
+{"qid":"fixtures-0006","split":"fixtures","category":"critical","text":"Alva hjälper Zorro.","gold":"ABSTAIN","accept":["ABSTAIN","NOT_SUPPORTED"],"group":"fx","relevant_ids":[],"note":"okänt ord"}
